@@ -1,29 +1,31 @@
 {
-  "version": "0.8.7.6",
-  "version_code": 80706,
+  "version": "0.8.7.7",
+  "version_code": 80707,
   "package": "com.astraforge.idle",
-  "size_bytes": 662380806,
-  "sha256": "843c6c5befdf61a145de90cc459d53886b9838f408f8f71176bfc7a7f5fae4fc",
+  "size_bytes": 665633745,
+  "sha256": "6960ba2be11203abf198d92d1952d97c04a03411566d38db539487fa8d7e0523",
   "schema_version": 1,
   "enabled": true,
   "channel": "beta",
   "notes": {
     "pt-BR": [
-      "Prólogo refeito, da praça da vila à Forja, à evacuação e à recuperação na fortaleza.",
-      "As escolhas da vila e da Forja podem despertar qualquer um dos 13 heróis. Dois companheiros sorteados têm histórias próprias, ficha 360° e seis habilidades para consultar.",
-      "O Guardião Ancestral da fase 400 usa novas animações e efeitos de raízes. Seus atributos de combate sobem 20%.",
-      "A Loja tem filtros por classe, fichas de heróis e novas capas de livros. A Formação ajusta a apresentação de Kharun.",
-      "Um APK universal atende Android ARM de 32 e 64 bits. A atualização usa o instalador nativo e preserva os dados ao instalar sobre a versão anterior."
+      "Grondar ganhou um lobby ilustrado, uma arena com profundidade e quatro ataques com movimentos e efeitos próprios.",
+      "O desafio abre na formação escolhida e usa os mesmos cálculos, habilidades e números de combate da campanha.",
+      "O inventário ganhou o espaço de anel. Há dez anéis épicos de Nv.10 a 100 com penetração e mais dois atributos. A Grande Têmpera permite ascender para lendário.",
+      "A partir de 29/11 às 19h de Brasília, Grondar sorteia anéis de Nv.10 a 50. A chance é de 1% por tentativa concluída e de mais 1% para cada jogador do top 10 se o chefe for vencido.",
+      "Os chefes principais dos Mundos 2 a 5 ganharam HP e defesa. Os encontros extras dos cinco mundos também foram revisados.",
+      "O APK universal inclui ARMv7 e ARM64 e pode ser instalado sobre a versão anterior."
     ],
     "en": [
-      "A rebuilt prologue takes you from the village square to the Forge, the evacuation, and recovery at the fortress.",
-      "Village and Forge choices can awaken any of the 13 heroes. Two randomly selected companions bring their own stories, a 360° profile, and six skills to explore.",
-      "The Stage 400 Ancestral Guardian has new animations and root effects. Its combat stats are 20% higher.",
-      "The Shop gains class filters, hero profiles, and new book covers. Formation improves Kharun’s presentation.",
-      "One universal APK supports 32-bit and 64-bit ARM Android. The update opens Android’s native installer and preserves data when installed over the previous version."
+      "Grondar has an illustrated lobby, a new arena with depth, and four attacks with distinct movement and impact effects.",
+      "The challenge opens with your chosen formation and uses the same calculations, skills and damage feedback as the campaign.",
+      "Inventory now has a ring slot. Ten epic rings from Lv. 10 to 100 have penetration and two extra stats. Tempering lets them ascend to Legendary.",
+      "Starting November 29 at 7 p.m. Brasilia time, Grondar rolls for Lv. 10 to 50 rings. There is a 1% chance per completed attempt and a 1% bonus roll for each top-ten player if Grondar is defeated.",
+      "Main bosses in Worlds 2 to 5 gained HP and defense, and extra encounters across all five worlds were reviewed.",
+      "The universal APK covers ARMv7 and ARM64 and installs over the previous build."
     ]
   },
-  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.7.6/Astraryx-Idle-v0.8.7.6-universal.apk",
+  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.7.7/Astraryx-Idle-v0.8.7.7-universal.apk",
   "signature_key_id": "astraryx_manifest_2026_11",
-  "signature": "lxRYNHe0AxfEiprAEY2tF7CxnaM9K6rL7kHkfckrgMLoqDXZg5ZrMMeo+A/AW9PKY/7XJWLyUw4YZnJXb1B8b8H4XgFOsTIIPgcCpa2JQGqcaCPSJ/FeaAUsYH0LAGM6/EAo441/7VixsHQKKvNAlsPEHg4KYiSfFtxa17kPmgzqcoCD1LpTT/TehSwvTlk+yTgOV1jUJHTFdBspMdMX90IpAicHohEMvuvp48KleK95Nfehu+5Oq8OzE4o4ycVC8VgjtvqZVIwjpR3aQdzYxcg1ZLAV+1HMEq3xMNM0gj5ApYHzHwmKILNIgrBCYIUukinPT/Z1Tsg9w1GkyGXt4blusYZGvnfag46PxQ6qaSKBPZfkJNzFFN+9gA3G2WqdPqf76axNiuTynby1JEAgNBrtkCr1YbMeNHhXQmnXgQuxn0MO6Rqw+KG/eYmnGMOl62BN+b/nd3K8Lexkgu6yTZlL6Xrq0+hsch6jAKSEkQtjB0lmYYPnE49ae0TABdF4"
+  "signature": "SHZUCZMeKJWefBzBOJpcqSN89Qj0Nx1BsAenDnxIXBE+erlf3Qexg4borqYJmm4t9f6FjWLbSELnOeG4q+k/09pr+p9TWKoEUNp15B2miHT67xSX7Kvrk9B/AO2YkREO8FfIDfJ+H5sM5A6/r6ePaWr8zGbz3BezqPOe4wTnEkZcLx3TZJZxulCpeC6LlPcyU2SkMlEmCzHngX6u4kQOJ6IZzr5HIFrg+e6Cfa7g1FYgUsRQiu06qzd9I+oP5Xw16jDOG2EKcycu4r7/1muC1CMaNt+gRq5s/ZlwQp8z6yokBLFx69wD3dPoiPwx6dNQXDmyNmgoueYDT4ftFQlAU7Zx45dySTB32wpF+kcwTZCUulju/dGHMj9Y2d74H0Qu9G0ShqtT+9+GseiHotCdWTjqvfv54VD+vM4B5/8V3YxILA1GyYfxA/9dAjB95ptiNhL0LkveYK51ixW/eGyY7y2Tw8kYc7QiGfL9olqyi11tG9R1rtawWMmH3ZR6bPFz"
 }
