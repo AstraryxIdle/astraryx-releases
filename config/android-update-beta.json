@@ -1,25 +1,29 @@
 {
-  "version": "0.8.7.5",
-  "version_code": 80705,
+  "version": "0.8.7.6",
+  "version_code": 80706,
   "package": "com.astraforge.idle",
-  "size_bytes": 630410537,
-  "sha256": "7b2808b66adee5ba6dfa278406f812489a7591f94d63e5c2d34c0332acc76a9d",
+  "size_bytes": 662380806,
+  "sha256": "843c6c5befdf61a145de90cc459d53886b9838f408f8f71176bfc7a7f5fae4fc",
   "schema_version": 1,
   "enabled": true,
   "channel": "beta",
   "notes": {
     "pt-BR": [
-      "Corrigido um fechamento do jogo no Android ao retornar à campanha, inclusive ao coletar Recompensas Offline.",
-      "O APK inclui as tabelas de atributos e experiência da Ascensão III.",
-      "Instale sobre a versão existente para preservar o progresso local."
+      "Prólogo refeito, da praça da vila à Forja, à evacuação e à recuperação na fortaleza.",
+      "As escolhas da vila e da Forja podem despertar qualquer um dos 13 heróis. Dois companheiros sorteados têm histórias próprias, ficha 360° e seis habilidades para consultar.",
+      "O Guardião Ancestral da fase 400 usa novas animações e efeitos de raízes. Seus atributos de combate sobem 20%.",
+      "A Loja tem filtros por classe, fichas de heróis e novas capas de livros. A Formação ajusta a apresentação de Kharun.",
+      "Um APK universal atende Android ARM de 32 e 64 bits. A atualização usa o instalador nativo e preserva os dados ao instalar sobre a versão anterior."
     ],
     "en": [
-      "Fixed an Android crash when returning to the campaign, including after claiming Offline Rewards.",
-      "The APK includes the Ascension III stat and experience tables.",
-      "Install over the existing version to keep local progress."
+      "A rebuilt prologue takes you from the village square to the Forge, the evacuation, and recovery at the fortress.",
+      "Village and Forge choices can awaken any of the 13 heroes. Two randomly selected companions bring their own stories, a 360° profile, and six skills to explore.",
+      "The Stage 400 Ancestral Guardian has new animations and root effects. Its combat stats are 20% higher.",
+      "The Shop gains class filters, hero profiles, and new book covers. Formation improves Kharun’s presentation.",
+      "One universal APK supports 32-bit and 64-bit ARM Android. The update opens Android’s native installer and preserves data when installed over the previous version."
     ]
   },
-  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.7.5/Astraryx-Idle-v0.8.7.5.apk",
+  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.7.6/Astraryx-Idle-v0.8.7.6-universal.apk",
   "signature_key_id": "astraryx_manifest_2026_11",
-  "signature": "VGDHoJAxpEKZRqaB3DscPv3DeraU+oO3urAhCV9Z9XjH0Qir9K6OAoNeHXIv50ViaZxsck6IQOn5ebBJPIlJyTUt03IwVMTRyV/Ul1CQkJgINECoE3Zwu2eTzT2xwfzIqf1zw3NG/ZH6w6xBnhA5ecpdO7gnVP/Gm9prWSUkCo0DxOjxNI5IZnIfCjvGr/vQfkXmcEb/flzzUrbN0Nhb/T8KTZWRFB7YTZBivTN1n4+Tgp/hLnIGNfuBzt4AU6IUrmXVfLOkjbGvZuTEl7R2z4GuEU4WrC/8An+XK0eVhgIaIfia7NmGXSGPol8p0YHUedgmydLbUd5VK16PVMTENwJDr5xkgbFHyzqc0ypnoVaNWxGRCKkfEWz4w4lKebXJwTPigvBkN7SCazDoHZjE6VzhvgQZc5r4X3T5Fsh+b/hjbU3WdpVOLXet8Y0zzC+GsZioyyrsgPkWb1Q6sc9PoxSvAZC1tAAiLBQCVNLY1wAXPzMctXA3kkUb0Bo9xTPk"
+  "signature": "lxRYNHe0AxfEiprAEY2tF7CxnaM9K6rL7kHkfckrgMLoqDXZg5ZrMMeo+A/AW9PKY/7XJWLyUw4YZnJXb1B8b8H4XgFOsTIIPgcCpa2JQGqcaCPSJ/FeaAUsYH0LAGM6/EAo441/7VixsHQKKvNAlsPEHg4KYiSfFtxa17kPmgzqcoCD1LpTT/TehSwvTlk+yTgOV1jUJHTFdBspMdMX90IpAicHohEMvuvp48KleK95Nfehu+5Oq8OzE4o4ycVC8VgjtvqZVIwjpR3aQdzYxcg1ZLAV+1HMEq3xMNM0gj5ApYHzHwmKILNIgrBCYIUukinPT/Z1Tsg9w1GkyGXt4blusYZGvnfag46PxQ6qaSKBPZfkJNzFFN+9gA3G2WqdPqf76axNiuTynby1JEAgNBrtkCr1YbMeNHhXQmnXgQuxn0MO6Rqw+KG/eYmnGMOl62BN+b/nd3K8Lexkgu6yTZlL6Xrq0+hsch6jAKSEkQtjB0lmYYPnE49ae0TABdF4"
 }
