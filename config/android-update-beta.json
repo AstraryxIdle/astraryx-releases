@@ -1,33 +1,29 @@
 {
-  "version": "0.8.7.8",
-  "version_code": 80708,
+  "version": "0.8.7.9",
+  "version_code": 80709,
   "package": "com.astraforge.idle",
-  "size_bytes": 665135350,
-  "sha256": "ea4b16b569a5226bf9f0420a2df2995466e391584b6cffc056840308fe83bccb",
+  "size_bytes": 665148023,
+  "sha256": "22df518d5ce99029d7d4e348ef815ff9ba9d8ec2a4612a02d9097ace2614178c",
   "schema_version": 1,
   "enabled": true,
   "channel": "beta",
   "notes": {
     "pt-BR": [
-      "A tela do primeiro apelido ganhou o visual do login, contador de caracteres e mensagens de erro mais claras.",
-      "O cadastro recupera o apelido da própria conta quando uma tentativa anterior já criou o perfil.",
-      "A capitã abre a história da campanha depois do prólogo. Derrote a Abelha Rainha Esmeralda na fase 200 e siga as raízes até o Guardião Ancestral na fase 400.",
-      "O diário mostra retratos dos chefes e monstros, fases, progresso e recompensas. O Mapa dos Mundos ganhou fichas panorâmicas das ilhas.",
-      "Use livros de Missão, Ascensão e Reset direto em Consumíveis. Pontos de atributo confirmados só podem ser redistribuídos com um Livro de Reset de Atributos.",
-      "A Oficina mostra a origem dos conhecimentos em novos cartões, e o Inventário ganhou uma ação para equipar os melhores itens compatíveis no herói selecionado.",
-      "A atualização mantém o instalador nativo e pode ser instalada por cima da versão anterior em ARMv7 e ARM64."
+      "Confirme o apelido para entrar no prólogo. Se ele já foi registrado numa tentativa anterior, entre com a mesma conta para retomar.",
+      "O botão de confirmação fica acessível com o teclado aberto e explica o que ajustar no apelido.",
+      "Grondar movimenta as patas, a cabeça e a mandíbula. As presas, o pisão, a investida e o rugido acompanham a animação.",
+      "A arena reorganiza vida global, tempo, dano e controles. O ranking publica contribuições confirmadas a cada cinco minutos.",
+      "A história das missões continua no diário, com as ordens da capitã para enfrentar os chefes das fases 200 e 400."
     ],
     "en": [
-      "The first nickname screen matches the sign-in screen, with a character counter and clearer error messages.",
-      "If a previous attempt already created your profile, nickname setup resumes with the name saved to your account.",
-      "After the prologue, the captain sends you to defeat the Emerald Bee Queen at Stage 200 and follow the roots to the Ancestral Guardian at Stage 400.",
-      "The quest journal shows portraits of bosses and monsters, stages, progress and rewards. The World Map has new panoramic island details.",
-      "Use Mission, Ascension and Reset books directly from Consumables. Confirmed attribute points require an Attribute Reset Book to reassign.",
-      "The Workshop shows where to earn each knowledge in new cards, and Inventory can equip the best compatible gear on the selected hero.",
-      "The update keeps the native installer and installs over the previous version on ARMv7 and ARM64."
+      "Confirm your nickname to enter the prologue. If a previous attempt registered it, sign in with the same account to continue.",
+      "The confirm button stays accessible while the keyboard is open and explains what to change in the nickname.",
+      "Grondar moves his paws, head and jaw. His tusk strike, stomp, charge and roar follow the attack animations.",
+      "The arena reorganizes shared health, time, damage and controls. The leaderboard publishes confirmed contributions every five minutes.",
+      "The quest story continues in the journal with the captain's orders to face the Stage 200 and Stage 400 bosses."
     ]
   },
-  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.7.8/Astraryx-Idle-v0.8.7.8-universal.apk",
+  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.7.9/Astraryx-Idle-v0.8.7.9-universal.apk",
   "signature_key_id": "astraryx_manifest_2026_11",
-  "signature": "jL8yxnhjO/+7jjc59I4Ciro7MuG793eoKaYDHezDv7RqtG/m4FGVzpNSHRtzRt5O/ETb3CayBzTVmWUex65ngm++2i48XSOoz28R0dmqkMx/vF2yK4W5VN0sENXMONfenR9qPQtoIqFp2jltxV+6NDELp55gLPgAHeud3rFrvLGhpC+HxUcQMbRXoZLkrpm36T/9upFW4pYgWwoDwro264Q1Qeob9MPqYUG7YWxHK83etVNbg33G9j/nxrXFGC85Hb/yOXD33meZbVJR/s6WBZIVGBt3J8T1hPaxB5Ar4dPnj3CS6hkDNqReBRUeYuEGYQb/arIXMYEh/4XcDXv1JcE2Nk83k9v4+lLm/Gl0P+kMhTQydrQVKwMvqZIIDG0uRFdN+wUO0ClM8aSmEDby9FnrNd/R3iKilbH5i8HoO+ov4WGjMsiqhQUpRStTVJbHf1/oYwFciIu8yYO4F9e4NTSdI4XtFCHQaB2CAufzGmFqCVNT4uk3erHnSsedFBCx"
+  "signature": "ddnZSVs6tLw2+cHIZgn9PEX0ivyzWEoFDqmKOUTKbhTHI/+cD0IDv2x8xWfxQIePPVsI9R3CVlbBuRIiUrNiIqUzyT/TJW5hwWRA6Phaas5Ftort8Xq50b28Ov9ZBlmObXbFwwyQf1Ftv5ZDmUCjMbOUE9k9J4sk4dju0JSs7noxGEYGPjvyKoAPhP7BI7LkJb7LALf+q8bIumS0qonixvxpz93QDUV4Cf/U7/3gPwgekFVzNLjEdVeIheacjnzBhkZ3BkG99bo2UJYgFUL1/JBZjU9ylBNJldTvDyyTjztrYSs5lkzRF38gqK8AKg8LB+wNy7WbHtwrGe4lheA5OSjMZtYm3eIzkTm61oqYoIQz9eFbEDsTpfnJIjXXKxKuZa92Bzdf++VAIwRUEo8VRgEkceC46jaa0BpsHm8mwSQTCZ26PVubSqdeAlKVWGJHKvH3NFN5cgzG7RmCYZgR1lrlJqVvtMiFemGUortSpleijy6jpXzI8dI+sGuUNKRh"
 }
