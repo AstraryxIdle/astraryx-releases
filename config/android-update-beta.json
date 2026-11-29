@@ -1,31 +1,33 @@
 {
-  "version": "0.8.7.7",
-  "version_code": 80707,
+  "version": "0.8.7.8",
+  "version_code": 80708,
   "package": "com.astraforge.idle",
-  "size_bytes": 665633745,
-  "sha256": "6960ba2be11203abf198d92d1952d97c04a03411566d38db539487fa8d7e0523",
+  "size_bytes": 665135350,
+  "sha256": "ea4b16b569a5226bf9f0420a2df2995466e391584b6cffc056840308fe83bccb",
   "schema_version": 1,
   "enabled": true,
   "channel": "beta",
   "notes": {
     "pt-BR": [
-      "Grondar ganhou um lobby ilustrado, uma arena com profundidade e quatro ataques com movimentos e efeitos próprios.",
-      "O desafio abre na formação escolhida e usa os mesmos cálculos, habilidades e números de combate da campanha.",
-      "O inventário ganhou o espaço de anel. Há dez anéis épicos de Nv.10 a 100 com penetração e mais dois atributos. A Grande Têmpera permite ascender para lendário.",
-      "A partir de 29/11 às 19h de Brasília, Grondar sorteia anéis de Nv.10 a 50. A chance é de 1% por tentativa concluída e de mais 1% para cada jogador do top 10 se o chefe for vencido.",
-      "Os chefes principais dos Mundos 2 a 5 ganharam HP e defesa. Os encontros extras dos cinco mundos também foram revisados.",
-      "O APK universal inclui ARMv7 e ARM64 e pode ser instalado sobre a versão anterior."
+      "A tela do primeiro apelido ganhou o visual do login, contador de caracteres e mensagens de erro mais claras.",
+      "O cadastro recupera o apelido da própria conta quando uma tentativa anterior já criou o perfil.",
+      "A capitã abre a história da campanha depois do prólogo. Derrote a Abelha Rainha Esmeralda na fase 200 e siga as raízes até o Guardião Ancestral na fase 400.",
+      "O diário mostra retratos dos chefes e monstros, fases, progresso e recompensas. O Mapa dos Mundos ganhou fichas panorâmicas das ilhas.",
+      "Use livros de Missão, Ascensão e Reset direto em Consumíveis. Pontos de atributo confirmados só podem ser redistribuídos com um Livro de Reset de Atributos.",
+      "A Oficina mostra a origem dos conhecimentos em novos cartões, e o Inventário ganhou uma ação para equipar os melhores itens compatíveis no herói selecionado.",
+      "A atualização mantém o instalador nativo e pode ser instalada por cima da versão anterior em ARMv7 e ARM64."
     ],
     "en": [
-      "Grondar has an illustrated lobby, a new arena with depth, and four attacks with distinct movement and impact effects.",
-      "The challenge opens with your chosen formation and uses the same calculations, skills and damage feedback as the campaign.",
-      "Inventory now has a ring slot. Ten epic rings from Lv. 10 to 100 have penetration and two extra stats. Tempering lets them ascend to Legendary.",
-      "Starting November 29 at 7 p.m. Brasilia time, Grondar rolls for Lv. 10 to 50 rings. There is a 1% chance per completed attempt and a 1% bonus roll for each top-ten player if Grondar is defeated.",
-      "Main bosses in Worlds 2 to 5 gained HP and defense, and extra encounters across all five worlds were reviewed.",
-      "The universal APK covers ARMv7 and ARM64 and installs over the previous build."
+      "The first nickname screen matches the sign-in screen, with a character counter and clearer error messages.",
+      "If a previous attempt already created your profile, nickname setup resumes with the name saved to your account.",
+      "After the prologue, the captain sends you to defeat the Emerald Bee Queen at Stage 200 and follow the roots to the Ancestral Guardian at Stage 400.",
+      "The quest journal shows portraits of bosses and monsters, stages, progress and rewards. The World Map has new panoramic island details.",
+      "Use Mission, Ascension and Reset books directly from Consumables. Confirmed attribute points require an Attribute Reset Book to reassign.",
+      "The Workshop shows where to earn each knowledge in new cards, and Inventory can equip the best compatible gear on the selected hero.",
+      "The update keeps the native installer and installs over the previous version on ARMv7 and ARM64."
     ]
   },
-  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.7.7/Astraryx-Idle-v0.8.7.7-universal.apk",
+  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.7.8/Astraryx-Idle-v0.8.7.8-universal.apk",
   "signature_key_id": "astraryx_manifest_2026_11",
-  "signature": "SHZUCZMeKJWefBzBOJpcqSN89Qj0Nx1BsAenDnxIXBE+erlf3Qexg4borqYJmm4t9f6FjWLbSELnOeG4q+k/09pr+p9TWKoEUNp15B2miHT67xSX7Kvrk9B/AO2YkREO8FfIDfJ+H5sM5A6/r6ePaWr8zGbz3BezqPOe4wTnEkZcLx3TZJZxulCpeC6LlPcyU2SkMlEmCzHngX6u4kQOJ6IZzr5HIFrg+e6Cfa7g1FYgUsRQiu06qzd9I+oP5Xw16jDOG2EKcycu4r7/1muC1CMaNt+gRq5s/ZlwQp8z6yokBLFx69wD3dPoiPwx6dNQXDmyNmgoueYDT4ftFQlAU7Zx45dySTB32wpF+kcwTZCUulju/dGHMj9Y2d74H0Qu9G0ShqtT+9+GseiHotCdWTjqvfv54VD+vM4B5/8V3YxILA1GyYfxA/9dAjB95ptiNhL0LkveYK51ixW/eGyY7y2Tw8kYc7QiGfL9olqyi11tG9R1rtawWMmH3ZR6bPFz"
+  "signature": "jL8yxnhjO/+7jjc59I4Ciro7MuG793eoKaYDHezDv7RqtG/m4FGVzpNSHRtzRt5O/ETb3CayBzTVmWUex65ngm++2i48XSOoz28R0dmqkMx/vF2yK4W5VN0sENXMONfenR9qPQtoIqFp2jltxV+6NDELp55gLPgAHeud3rFrvLGhpC+HxUcQMbRXoZLkrpm36T/9upFW4pYgWwoDwro264Q1Qeob9MPqYUG7YWxHK83etVNbg33G9j/nxrXFGC85Hb/yOXD33meZbVJR/s6WBZIVGBt3J8T1hPaxB5Ar4dPnj3CS6hkDNqReBRUeYuEGYQb/arIXMYEh/4XcDXv1JcE2Nk83k9v4+lLm/Gl0P+kMhTQydrQVKwMvqZIIDG0uRFdN+wUO0ClM8aSmEDby9FnrNd/R3iKilbH5i8HoO+ov4WGjMsiqhQUpRStTVJbHf1/oYwFciIu8yYO4F9e4NTSdI4XtFCHQaB2CAufzGmFqCVNT4uk3erHnSsedFBCx"
 }
