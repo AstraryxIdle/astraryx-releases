@@ -1,29 +1,31 @@
 {
-  "version": "0.8.7.9",
-  "version_code": 80709,
+  "version": "0.8.8.0",
+  "version_code": 80800,
   "package": "com.astraforge.idle",
-  "size_bytes": 665148023,
-  "sha256": "22df518d5ce99029d7d4e348ef815ff9ba9d8ec2a4612a02d9097ace2614178c",
+  "size_bytes": 672869156,
+  "sha256": "130872c36b9bd341f2073033edd870a4dabc5c2dcd4e4f0c785c7df0ede95104",
   "schema_version": 1,
   "enabled": true,
   "channel": "beta",
   "notes": {
     "pt-BR": [
-      "Confirme o apelido para entrar no prólogo. Se ele já foi registrado numa tentativa anterior, entre com a mesma conta para retomar.",
-      "O botão de confirmação fica acessível com o teclado aberto e explica o que ajustar no apelido.",
-      "Grondar movimenta as patas, a cabeça e a mandíbula. As presas, o pisão, a investida e o rugido acompanham a animação.",
-      "A arena reorganiza vida global, tempo, dano e controles. O ranking publica contribuições confirmadas a cada cinco minutos.",
-      "A história das missões continua no diário, com as ordens da capitã para enfrentar os chefes das fases 200 e 400."
+      "A ficha dos 13 heróis ocupa a tela inteira. A vitrine da Forja traz giro em oito ângulos, ampliação e animações próprias.",
+      "A tela de Ascensão mostra a jornada, os requisitos e as recompensas das três estrelas disponíveis. A terceira libera o nível 150 e habilidades até o nível 20.",
+      "As 78 habilidades têm fichas revisadas em português e inglês. Todas mostram os efeitos do nível atual e do próximo nível, quando disponível.",
+      "Atributos ganhou um guia de ganhos por ponto e um atalho para usar o Livro de Reset. Os ganhos foram rebalanceados e os pontos já distribuídos foram preservados.",
+      "O prólogo ganhou falas com retratos, novos movimentos no resgate e uma passagem mais clara da retirada para a recuperação na fortaleza.",
+      "Ceryndra ganhou novos quadros e efeitos. A Lyn acumula Harmonia em escudos e prioriza Disparo Preciso no AUTO quando resta um inimigo."
     ],
     "en": [
-      "Confirm your nickname to enter the prologue. If a previous attempt registered it, sign in with the same account to continue.",
-      "The confirm button stays accessible while the keyboard is open and explains what to change in the nickname.",
-      "Grondar moves his paws, head and jaw. His tusk strike, stomp, charge and roar follow the attack animations.",
-      "The arena reorganizes shared health, time, damage and controls. The leaderboard publishes confirmed contributions every five minutes.",
-      "The quest story continues in the journal with the captain's orders to face the Stage 200 and Stage 400 bosses."
+      "All 13 heroes have full-screen profiles. The Forge showcase offers eight viewing angles, zoom and individual animations.",
+      "The Ascension screen shows the journey, requirements and rewards for the three available stars. The third unlocks hero level 150 and skill level 20.",
+      "All 78 skill sheets were revised in Brazilian Portuguese and English. Each shows its current effects and the next level when available.",
+      "Attributes has a guide to gains per point and a shortcut for the Reset Book. Gains were rebalanced and existing point allocations are preserved.",
+      "The prologue adds speaker portraits, new rescue animations and a clearer transition from the evacuation to the hero's recovery at the fortress.",
+      "Ceryndra gains new frames and effects. Lyn builds Harmony through shields and prioritizes Precise Shot in AUTO when only one enemy remains."
     ]
   },
-  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.7.9/Astraryx-Idle-v0.8.7.9-universal.apk",
+  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.8.0/Astraryx-Idle-v0.8.8.0-universal.apk",
   "signature_key_id": "astraryx_manifest_2026_11",
-  "signature": "ddnZSVs6tLw2+cHIZgn9PEX0ivyzWEoFDqmKOUTKbhTHI/+cD0IDv2x8xWfxQIePPVsI9R3CVlbBuRIiUrNiIqUzyT/TJW5hwWRA6Phaas5Ftort8Xq50b28Ov9ZBlmObXbFwwyQf1Ftv5ZDmUCjMbOUE9k9J4sk4dju0JSs7noxGEYGPjvyKoAPhP7BI7LkJb7LALf+q8bIumS0qonixvxpz93QDUV4Cf/U7/3gPwgekFVzNLjEdVeIheacjnzBhkZ3BkG99bo2UJYgFUL1/JBZjU9ylBNJldTvDyyTjztrYSs5lkzRF38gqK8AKg8LB+wNy7WbHtwrGe4lheA5OSjMZtYm3eIzkTm61oqYoIQz9eFbEDsTpfnJIjXXKxKuZa92Bzdf++VAIwRUEo8VRgEkceC46jaa0BpsHm8mwSQTCZ26PVubSqdeAlKVWGJHKvH3NFN5cgzG7RmCYZgR1lrlJqVvtMiFemGUortSpleijy6jpXzI8dI+sGuUNKRh"
+  "signature": "bZWMvL/BwYBAx9SLIUiMWXSe2QrhE6k9QNJ6fBad62Te52xnCzQHXV5gl8u4UDhfaJk0yEunnHBtNQoH4Dm5s7qPCqi1qbcrjEqJuLcGYBn+av/gHa/bfyH48V2eHANKMAXuKIIg4twtE2SkT8+QyHsZTuOTSxGIeORRmiEccK/nvKE55dE1v70s+LDr5+i03FxO498lAc5xuVGHxitVaMl+bQP4Attb9773Re1z9SqimsgTwQAss47vPCgAh6t4FfQbmhirN8g9oFKbCRCgqa/Xb0aqp9EzG9+6WTA2Xjjouzdb9Wi6PqjmsQ7yLFclYcWuPd6689BI3mklsgfWKb4kfVINc9pnRpd6jtSxWsAKvsXXI+VU+xRfeLFlP9Sc0dYY2dNPKoJpv95MpV/PqnFhpITtwJrqBrFpUbwgbM5mDlUJtenHAbOWvfI/1GUYK9upKxfTa63Gd4VFHcO1tJp46T8rvAt/f6SJLFRvZjRb32mVNjHzk1mDo9kLenPY"
 }
