@@ -1,31 +1,27 @@
 {
-  "version": "0.8.8.1",
-  "version_code": 80801,
+  "version": "0.8.8.2",
+  "version_code": 80802,
   "package": "com.astraforge.idle",
-  "size_bytes": 643826114,
-  "sha256": "3b0e9e167232ac3c2506866e6d9b99e44f8d181213b7988204d1b256c3976506",
+  "size_bytes": 643835613,
+  "sha256": "9183099f4a824d47786d8f1dd08c9a8b17c4ed53cdf156d5431547d08094ee10",
   "schema_version": 1,
   "enabled": true,
   "channel": "beta",
   "notes": {
     "pt-BR": [
-      "A Formação 3×3 ocupa melhor a tela, com portais animados, fileiras identificadas e acesso aos heróis disponíveis. Salvar e aplicar formações continuam sendo ações separadas.",
-      "Heróis e Ascensão ganharam seta de voltar e guia inferior. A loja tem novas fichas de recrutamento, e os anexos do Correio são confirmados na própria mensagem.",
-      "As sete abas de Missões ganharam a mesma apresentação. São cinco missões diárias de um catálogo de 60, com caçadas atualizadas e novas metas na Ascensão e nas Conquistas.",
-      "Ouro e XP foram ajustados nas 2.150 fases. No Mundo 4, fases comuns pagam entre 360 e 440 de ouro base, e os chefes chegam a 5.280. O custo em ouro de fabricação e melhorias de equipamento diminuiu.",
-      "O ouro e a XP offline usam 10% da produção online da fase global 100 por até 12 horas. Materiais e equipamentos usam a fase elegível da conta por até seis horas.",
-      "Os perfis gráficos Baixo e Médio reduzem a carga dos efeitos de Grondar. O cliente faz menos consultas repetidas, e o atualizador limpa pacotes de versões já instaladas."
+      "A entrada recupera resgates do Correio e operações da Arena que ficaram pendentes. O jogo reaproveita o recibo original para evitar repetir a operação.",
+      "Se a revisão do salvamento mudar durante a entrada, o jogo oferece a recuperação pela nuvem e preserva o progresso local em backup.",
+      "Heróis e Ascensão reaproveitam molduras e efeitos estáticos. Formação e Missões carregam parte da arte conforme ela aparece na tela.",
+      "Habilidades prepara as fichas por herói, e Atributos abre o guia e o detalhe de bônus sob demanda. O Correio continua rolando enquanto confirma o resgate."
     ],
     "en": [
-      "The 3×3 Formation makes better use of the screen, with animated portals, labeled rows, and access to available heroes. Saving and applying a formation remain separate actions.",
-      "Heroes and Ascension now have a back arrow and bottom navigation. The shop has new recruitment cards, and mail attachment claims are confirmed in the message itself.",
-      "All seven Missions tabs share a new layout. Five daily missions are selected from a pool of 60, with revised Hunts and new Ascension and Achievement targets.",
-      "Gold and XP were adjusted across all 2,150 stages. Regular World 4 stages award 360–440 base gold, and bosses award up to 5,280. Crafting and equipment upgrades cost less gold.",
-      "Offline gold and XP accrue for up to 12 hours at 10% of online earnings on global Stage 100. Materials and equipment use the account's eligible stage for up to six hours.",
-      "Low and Medium graphics profiles reduce the cost of Grondar's effects. The client makes fewer duplicate requests, and the updater removes packages for already installed versions."
+      "Sign-in recovers pending mail claims and Arena transactions. The game reuses the original receipt to avoid repeating the operation.",
+      "If the save revision changes during sign-in, the game offers cloud recovery and keeps a local backup.",
+      "Heroes and Ascension reuse static frames and effects. Formation and Missions load some artwork as it comes into view.",
+      "Skills builds cards per hero, and Attributes opens its guide and bonus details on demand. Mail stays scrollable while a claim is confirmed."
     ]
   },
-  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.8.1/Astraryx-Idle-v0.8.8.1-universal.apk",
+  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.8.2/Astraryx-Idle-v0.8.8.2-universal.apk",
   "signature_key_id": "astraryx_manifest_2026_11",
-  "signature": "1astWHW2/HlEaUgYVAdj0m9bpTKaCgya2f19C3MPNJ/H2oovIWQEAw2DFVne8QlbLmhJli0IurzoYzA/NyJg5BzJrqnNrRW/yfWHggjDFSxYiTDr8dcpRSu1LnwGqD4yVoHnhj7Mb2FdD/iM0HdgkZ/G1eR80i8uWGHzMf+YYSySjZwUcdgETjNnZE6FwwUcwTzR/4eT0je25UsB+mwiAn2WXTzXSdZUlFTHFbEINKVS4tYxo2KP6ggcKx48ngO4AlVXAxnXF+Rg0sFPCU5NUltZFfoAhSubr94hxE3cK0pL9UaHicqHUgHkdalLfG8QFfTAhuTsNtiIgVxJ5th910Se1r10hCO+WnUfX2XHucT82Ce4Wf2HgX8vh4pE9ML9zzQu23v8YZawvyPaPL34pkv+EY1zaOcYglyxOYN4Ns3w4DZ6lPEeaInzkZZM705UUX+R43gp0+zm8kBbMuFXM8sw8advomzAz50SxPPA+Lb5ViO3wNadDiPdjNBZC7u7"
+  "signature": "ScWGwpMmX+fHOPGboxBjgt+KjwsGAmopPDLqhGqGbZvfxY0Sq27XpiEUOxjfQiPAhEDCG+IZ2Xh4+f22RfZaCQgJwRypPch03wmevJRZL3AuyqhxoiReCbI0xc+ygpFmVmUuxGQufbEXVtL0BsRy42rQ5twLs/OVEnPfZOUsJcir8l/s5jOX3BOFbNfduJ7miTW1b7fq0D3QGP1dje18bY7W76aP8lytwE2p0MTAxyKBpvLMZWPUwu4jjnAlTZfaaPH+t/mOvfh96NYYtukd82AygC6LZ3uoF+M6U7Vg8XB+T4iwG9NevjPYMp8rkAzZHRXh4X35Z7sgHqMiDVMQggSTo8mHV/bfwM5pbSt39gAhFeOvXmI/yyqI1Fp9bsc99mXyWemKyJ9j6k/8H7VCjyPelpC3XRBf2qkvYNzA2JeR5ZBStHffVhXFb9Zl5f7awk+z5f4JjIyA5ayb254vYTW1N9x9Rws69t3KAQbT0qFUIRm86FnrrrhcvtK0P2g4"
 }
