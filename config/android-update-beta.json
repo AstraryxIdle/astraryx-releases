@@ -1,25 +1,31 @@
 {
-  "version": "0.8.8.3",
-  "version_code": 80803,
+  "version": "0.8.8.4",
+  "version_code": 80804,
   "package": "com.astraforge.idle",
-  "size_bytes": 643832777,
-  "sha256": "eb209ae366b8b7b23b692622982e9c0fcdbc6d817650a6832354bdd6b4d7303d",
+  "size_bytes": 643966350,
+  "sha256": "56210eec7712cc490475efcd78b1781eab0aa02bc8ed5f032b808b311dd964e1",
   "schema_version": 1,
   "enabled": true,
   "channel": "beta",
   "notes": {
     "pt-BR": [
-      "Todos os chefes, incluindo a Abelha, ganharam 5% de HP, ataque e defesa.",
-      "Chefes também ganharam 5 pontos percentuais de chance e dano crítico, resistência crítica e a controle, evasão, precisão e penetração.",
-      "Os monstros comuns da campanha ganharam 10% nos atributos de combate a partir da fase global 201."
+      "A Grande Têmpera tem interface renovada para Refino, Têmpera, Evolução e Ascensão. O nome completo do herói aparece ao lado de Trocar herói, sem retrato no cabeçalho.",
+      "O Canto da Sereia de Nerissa ganhou uma sequência animada da lira ao aliado. O Espírito da Canção e a Balada do Véu Eterno receberam novos efeitos visuais.",
+      "Os cinco mundos receberam trilhas originais com transições suaves e repetição contínua.",
+      "Combate, Loja e Correio receberam otimizações de renderização e atualização da interface.",
+      "O Guardião Ancestral da fase 400 recebeu 30.000 de HP. A Rainha Fúngica do Eclipse e o Núcleo da Corrupção receberam 50.000 de HP cada. A Matriarca da Mata, o Espreita do Véu e o Cadinho Vivo ganharam vida, defesa e chance crítica.",
+      "Morvann causa o dobro de dano contra Grondar, as habilidades de Vaelor foram reforçadas e o autoataque de Kael agora usa 160% do ataque. A campanha rende metade do XP de herói e a chance-base de equipamento Nv.1–40 nas fases globais passou para 4,8%. Os anéis épicos de Grondar ganharam brilho animado no Inventário e no Correio."
     ],
     "en": [
-      "All bosses, including the Emerald Queen Bee, gained 5% health, attack, and defense.",
-      "Bosses also gained 5 percentage points of critical chance and damage, critical and crowd-control resistance, dodge, accuracy, and penetration.",
-      "Normal campaign enemies gained 10% combat stats from global stage 201 onward."
+      "The Great Tempering interface has been redesigned for Refinement, Tempering, Evolution, and Ascension. Each hero’s full name appears beside Change Hero with no portrait in the header.",
+      "Nerissa’s Siren Song now has an animated sequence from her lyre to the ally. Spirit of Song and Ballad of the Eternal Veil also received new effects.",
+      "All five worlds received original music with smooth transitions and seamless loops.",
+      "Combat, Shop, and Mail received rendering and interface update optimizations.",
+      "The Ancestral Guardian at stage 400 gained 30,000 HP. The Eclipse Fungal Queen and the Core of Corruption each gained 50,000 HP. The Forest Matriarch, Veil Lurker, and Living Crucible gained health, defense, and critical chance.",
+      "Morvann deals double damage against Grondar, Vaelor’s skills have been strengthened, and Kael’s basic attack now uses 160% of attack. Campaign victories grant half the hero XP, and the base equipment drop chance for levels 1–40 in global stages is now 4.8%. Grondar’s epic rings have an animated glint in Inventory and Mail."
     ]
   },
-  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.8.3/Astraryx-Idle-v0.8.8.3-universal.apk",
+  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.8.4/Astraryx-Idle-v0.8.8.4-universal.apk",
   "signature_key_id": "astraryx_manifest_2026_11",
-  "signature": "29KMxchUN60CXYYINrL/DbZucY7bX46zqW7wX3U07RnOq/QgW3tZUZ8TvI/UJ0edB2MbDwgzvrliSUIpqEps8j7DQtnwlpURjS7SYSJppW0L881rNb2eShxiygaIVunwDWLPrHZx+2XNt0i3Po7NAydrdM9pVwmeTXbP7qkxld5F5TUv8cOeSRnPjTNBWw0/NvSIntBDMFOmP7yaqFcr9bzRZvy37ojm1tyClrzJjissVRDYmrDFOQYtaU0+q83XmQntzbiE/obxKm4WGyusS3mmXPYhPz8/oo8HqQkjXWQrlHkqOqeWF1cMlOH13GPEWBzaZIaY65MUShItuXESR5kkp5VLyf+e+HhWzuy8YBxCf9R5y+1LigvE7CpA5OfG53XyOsjcnhooH8yyLTHRdLFCaA3w4VQwbDDB8LZ93iRcdZu/NAGiRtdaORyImStzJ9HLMTq5QQajeeonhKmhZgI8jD9cOiUDr54VBbibyVTzDoXrl+Vmt8TyrgJFbe+w"
+  "signature": "UK6LSWH6G9sQsmFrRdsLPA/397tqeYzCqHyVjXH5J8NEgPDr4Y5Een+HrfVvfUHhTwt/olrnGuTuw9whizpmXBXZdXpiendxcr8nZT6MONT9wxTgcvPX5McPmrk+m/O4gwumZWZQ0DBlTc5CaC4K8ITj/S+LG+wEhXy6w6z2Y6EVukMnsYtJBUdoQAiH8aIhFAqgJ/V3xkmH+84nENiEeROWZK5nb1OFMPbbxrg1oDRfcocFMMC4IhhovDo02lpAHj4RuXaUXQfI7r5c2BlDahZF1Kg5uctP9PW56Kmxa7cczyxaUwpijBgtxjewpakSXM4nIKlsOgLp44l6+vqlQhFnvN6zK5ORQgeapJmDRoF51PZOzCJqqkIlgLICVjRvUrmKB/M1UKM++M2GKCrT1+RYCsi5PVMMgbux97sz2fFZVDdBNVZ6S3rRiBx8NfBFZ48eFuI4TgiTyFUSsW1sO8bGTtLol+h1x/aYpkgJ9yqHAD8eXZS8MjwZa5bDWKFX"
 }
