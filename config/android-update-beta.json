@@ -1,27 +1,25 @@
 {
-  "version": "0.8.8.2",
-  "version_code": 80802,
+  "version": "0.8.8.3",
+  "version_code": 80803,
   "package": "com.astraforge.idle",
-  "size_bytes": 643835613,
-  "sha256": "9183099f4a824d47786d8f1dd08c9a8b17c4ed53cdf156d5431547d08094ee10",
+  "size_bytes": 643832777,
+  "sha256": "eb209ae366b8b7b23b692622982e9c0fcdbc6d817650a6832354bdd6b4d7303d",
   "schema_version": 1,
   "enabled": true,
   "channel": "beta",
   "notes": {
     "pt-BR": [
-      "A entrada recupera resgates do Correio e operações da Arena que ficaram pendentes. O jogo reaproveita o recibo original para evitar repetir a operação.",
-      "Se a revisão do salvamento mudar durante a entrada, o jogo oferece a recuperação pela nuvem e preserva o progresso local em backup.",
-      "Heróis e Ascensão reaproveitam molduras e efeitos estáticos. Formação e Missões carregam parte da arte conforme ela aparece na tela.",
-      "Habilidades prepara as fichas por herói, e Atributos abre o guia e o detalhe de bônus sob demanda. O Correio continua rolando enquanto confirma o resgate."
+      "Todos os chefes, incluindo a Abelha, ganharam 5% de HP, ataque e defesa.",
+      "Chefes também ganharam 5 pontos percentuais de chance e dano crítico, resistência crítica e a controle, evasão, precisão e penetração.",
+      "Os monstros comuns da campanha ganharam 10% nos atributos de combate a partir da fase global 201."
     ],
     "en": [
-      "Sign-in recovers pending mail claims and Arena transactions. The game reuses the original receipt to avoid repeating the operation.",
-      "If the save revision changes during sign-in, the game offers cloud recovery and keeps a local backup.",
-      "Heroes and Ascension reuse static frames and effects. Formation and Missions load some artwork as it comes into view.",
-      "Skills builds cards per hero, and Attributes opens its guide and bonus details on demand. Mail stays scrollable while a claim is confirmed."
+      "All bosses, including the Emerald Queen Bee, gained 5% health, attack, and defense.",
+      "Bosses also gained 5 percentage points of critical chance and damage, critical and crowd-control resistance, dodge, accuracy, and penetration.",
+      "Normal campaign enemies gained 10% combat stats from global stage 201 onward."
     ]
   },
-  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.8.2/Astraryx-Idle-v0.8.8.2-universal.apk",
+  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.8.3/Astraryx-Idle-v0.8.8.3-universal.apk",
   "signature_key_id": "astraryx_manifest_2026_11",
-  "signature": "ScWGwpMmX+fHOPGboxBjgt+KjwsGAmopPDLqhGqGbZvfxY0Sq27XpiEUOxjfQiPAhEDCG+IZ2Xh4+f22RfZaCQgJwRypPch03wmevJRZL3AuyqhxoiReCbI0xc+ygpFmVmUuxGQufbEXVtL0BsRy42rQ5twLs/OVEnPfZOUsJcir8l/s5jOX3BOFbNfduJ7miTW1b7fq0D3QGP1dje18bY7W76aP8lytwE2p0MTAxyKBpvLMZWPUwu4jjnAlTZfaaPH+t/mOvfh96NYYtukd82AygC6LZ3uoF+M6U7Vg8XB+T4iwG9NevjPYMp8rkAzZHRXh4X35Z7sgHqMiDVMQggSTo8mHV/bfwM5pbSt39gAhFeOvXmI/yyqI1Fp9bsc99mXyWemKyJ9j6k/8H7VCjyPelpC3XRBf2qkvYNzA2JeR5ZBStHffVhXFb9Zl5f7awk+z5f4JjIyA5ayb254vYTW1N9x9Rws69t3KAQbT0qFUIRm86FnrrrhcvtK0P2g4"
+  "signature": "29KMxchUN60CXYYINrL/DbZucY7bX46zqW7wX3U07RnOq/QgW3tZUZ8TvI/UJ0edB2MbDwgzvrliSUIpqEps8j7DQtnwlpURjS7SYSJppW0L881rNb2eShxiygaIVunwDWLPrHZx+2XNt0i3Po7NAydrdM9pVwmeTXbP7qkxld5F5TUv8cOeSRnPjTNBWw0/NvSIntBDMFOmP7yaqFcr9bzRZvy37ojm1tyClrzJjissVRDYmrDFOQYtaU0+q83XmQntzbiE/obxKm4WGyusS3mmXPYhPz8/oo8HqQkjXWQrlHkqOqeWF1cMlOH13GPEWBzaZIaY65MUShItuXESR5kkp5VLyf+e+HhWzuy8YBxCf9R5y+1LigvE7CpA5OfG53XyOsjcnhooH8yyLTHRdLFCaA3w4VQwbDDB8LZ93iRcdZu/NAGiRtdaORyImStzJ9HLMTq5QQajeeonhKmhZgI8jD9cOiUDr54VBbibyVTzDoXrl+Vmt8TyrgJFbe+w"
 }
