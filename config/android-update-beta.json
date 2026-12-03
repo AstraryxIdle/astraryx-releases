@@ -1,23 +1,27 @@
 {
-  "version": "0.8.8.5",
-  "version_code": 80805,
+  "version": "0.8.9.0",
+  "version_code": 80900,
   "package": "com.astraforge.idle",
-  "size_bytes": 644003696,
-  "sha256": "eb0568a8f087c92ba0085611f51423ac8c3aa0dfd49255439c8df81df1a01cef",
+  "size_bytes": 562289174,
+  "sha256": "4365c78a8ced5efc8f2d4fee40c0279cc892425d073e0cf10221b67a874113dc",
   "schema_version": 1,
   "enabled": true,
   "channel": "beta",
   "notes": {
     "pt-BR": [
-      "As trilhas originais dos Mundos 1 a 5 voltaram. Cada mundo toca sua própria faixa com repetição contínua e transição gradual entre faixas.",
-      "Ouro e Gemas voltaram a ficar alinhados às molduras na barra superior dos celulares."
+      "Dungeons Infinitas entram em playtest com Skarnath e Nythor, arenas próprias, recompensas por andar, tickets e ranking com atualização a cada seis horas.",
+      "Kael e Nymeris ganharam sprites e habilidades renovados. Julgamento do Leão marca inimigos para a equipe e Ascensão Profana mantém o progresso entre as fases da campanha.",
+      "Os chefes da campanha ganharam novas animações e efeitos. Encontros extras têm arenas próprias, e os inimigos dos Mundos 2 a 5 receberam ajustes de dificuldade.",
+      "Atributos, Habilidades e a tela de Dungeons foram otimizados. Os ícones de status em combate ocupam menos espaço."
     ],
     "en": [
-      "The original themes for Worlds 1–5 are back. Each world has its own looping track with smooth transitions between themes.",
-      "Gold and Gems are aligned inside their frames in the top bar on phones."
+      "Infinite Dungeons enter playtesting with Skarnath and Nythor, dedicated arenas, floor rewards, tickets, and rankings refreshed every six hours.",
+      "Kael and Nymeris have refreshed sprites and skills. Lion’s Judgment marks enemies for the party, and Profane Ascension carries progress between campaign stages.",
+      "Campaign bosses have new animations and effects. Rare encounters have dedicated arenas, and enemy difficulty has been adjusted across Worlds 2–5.",
+      "Attributes, Skills, and Dungeons have been optimized. In-battle status icons take up less space."
     ]
   },
-  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.8.5/Astraryx-Idle-v0.8.8.5-universal.apk",
+  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.9.0/Astraryx-Idle-v0.8.9.0-universal.apk",
   "signature_key_id": "astraryx_manifest_2026_11",
-  "signature": "2StjUPr7i+MdwcNWZ/4zSbw2HClqC6Noeg1Cn1tkXswjPiLXBB3J3GRJELW6rJRRZhlKlUwqhh8Qztmge0dKrOWCJ2Xd7Cpv/8p+NbQv1O1pGG+2I+34mPqcAhl8jDAo1qxZT83k4I7NSSl+8eH2YwwtLFa2iNvtKNM05I6DneI9u5hNVbHVRAWDmZRqLPnu435sbaPc7/zKC+8nz4QT28h8SCYsXEZ06s3GDwcGdMgSNaLPHZAvsNFMaXyk9LtMwJW4QCmcehA8D0oQywV0zZNmYc+vELmG+/aO5tQVUa2zk5UDLEio6i0OGayEKic3LlVTVjR730H4yfos+UiBHusECEcfJrexGqVFA1VCqrBFPLQ48uoNrzd2ryR0ZoGE1PGDzrnTMBjyOiSLq0w6YccYyMyy9qx73LiEt+WZt/o69W5p2BIch4xBSZF+ksz9iivObd43Ob0lFPdkzvtKAuNvr595X38/FotXWAtamG91nf3BtwiTXbJdguLP04Ob"
+  "signature": "pLRkunEL/B7hlYDs/9p+t5TE2TmqqG1of1gefp9jtYOhj9Fxc8pTEfneUPGrpxN5CqX023jc0miGxfxyOJUt3HuvVK0NePWQ1JjN+dbZ7J1zZEZmsYnrR8Lm3b0Katt0EFDsc9w6WKc6e5w5h2uf/hqp/fyO4S350h3wa0sMVCJQmm3v1RiwAdAO0E7GH/LlNRuXn2mfd7AXy/JDm+AZNAbN8gJMpBdCE1+UWVm/TZtj5xGoAGqQWDPRUluuezdMnLmaVrOYQyG3iavV0nkTlJiAoE2GXzB1UvH/Xe25YvZ7B2mpN8unuoaMxGV0mpIh0QM/KAK9VuzcAzmxrhgBpBwmhefVRu1n0kwqB59jgsEDU9B/DHQCSY8GDq6HMQZ7XugYR7bRSe0WZZJQqwZAWtY4P/62bmFTZ3lkAaveY3tkCAwUfTM5zsJNuoJXUBFam+Lv5reu1L8rFcDWfA+xXh5YJ0NLYf31mv8KgZ15pBeudyhsOxgKMY6IvUhJZqoS"
 }
