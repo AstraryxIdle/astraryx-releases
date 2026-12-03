@@ -1,29 +1,27 @@
 {
-  "version": "0.8.9.1",
-  "version_code": 80901,
+  "version": "0.8.9.2",
+  "version_code": 80902,
   "package": "com.astraforge.idle",
-  "size_bytes": 565708087,
-  "sha256": "6e430016d40de56a12049ee21cc168b7d62af08820563cd93bd1b5baa7fc27ea",
+  "size_bytes": 569438828,
+  "sha256": "5944813f586e944f9d246013c900471520cedd4dc230f8c12203dba53b1ea94f",
   "schema_version": 1,
   "enabled": true,
   "channel": "beta",
   "notes": {
     "pt-BR": [
-      "O Mundo Global recalcula menos dados a cada quadro, reduzindo o custo da simulação e do HUD durante a batalha.",
-      "Heróis, Inventário, Atributos, Habilidades, Forja e outras telas carregam recursos em segundo plano para reduzir os travamentos durante a navegação. O Correio reaproveita as prévias das mensagens.",
-      "Os três desafios das Dungeons Infinitas estão disponíveis para todas as contas. Vaelkor guarda a Câmara Primordial ao lado de Skarnath, no Cárcere Glacial, e Nythor, no Abismo Sombrio.",
-      "A renovação diária repõe as tentativas e preserva o maior andar de cada dungeon. A tela de vitória mostra o andar liberado, os saques e as tentativas restantes.",
-      "O Correio aceita tickets avulsos das Dungeons. Resgate os anexos da carta de presente para adicionar os tickets ao seu estoque."
+      "A troca de telas mantém a tela atual aberta enquanto o destino fica pronto. Toques seguidos levam à última aba escolhida.",
+      "Inventário, Heróis, Atributos, Habilidades, Forja e Correio atualizam somente os controles que mudaram durante as ações.",
+      "A campanha recupera equipes salvas com todos os heróis nocauteados. Foram reduzidas atualizações repetidas nas barras e nos indicadores de combate.",
+      "A Arena 5×5 e o Duelo 1×1 ganharam um coliseu noturno, retratos oficiais, novas molduras e controles próprios."
     ],
     "en": [
-      "Global World recalculates less data each frame, reducing simulation and HUD work during battle.",
-      "Heroes, Inventory, Attributes, Skills, Forge and other screens load resources in the background to reduce navigation stalls. Mail reuses message previews.",
-      "All three Infinite Dungeon challenges are available to every account. Vaelkor guards the Primordial Chamber alongside Skarnath in the Glacial Prison and Nythor in the Shadow Abyss.",
-      "The daily reset restores attempts and preserves each dungeon’s highest floor. The victory screen shows the unlocked floor, loot and attempts remaining.",
-      "Mail can deliver Infinite Dungeon entry tickets. Claim the gift attachment to add the tickets to your balance."
+      "The current screen stays open until the destination is ready. Repeated taps open the last selected tab.",
+      "Inventory, Heroes, Attributes, Skills, Forge and Mail refresh only the controls affected by an action.",
+      "The campaign recovers saved parties if all heroes were knocked out. Combat bars and indicators update with less redundant work.",
+      "The 5×5 Arena and 1×1 Duel have a nighttime coliseum, official portraits, new frames and their own controls."
     ]
   },
-  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.9.1/Astraryx-Idle-v0.8.9.1-universal.apk",
+  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.9.2/Astraryx-Idle-v0.8.9.2-universal.apk",
   "signature_key_id": "astraryx_manifest_2026_11",
-  "signature": "NwwEw02EbFx4B3FVLCvuV2pm30DSsq7i39vZgwhSJoxbPiOdWlBcsYHkQkZssGSfTJlC0mE6Wv0QnwIVlzTMujfln+TPBo+8u/c9fe9lSGk5eGPz2ML59kaSIMi9u5YghX8nxKpZx6WHUf08Mb+n2rpQlJLoROJGe2azN58WB2Tpyc0rDIBBkZgMiAdJWZz3qBXFcn/nHxATAHj8UpAGYo0G9gsdKLWMmSXpKCh8uvzPHoggirCZUGE1DjLYebZGA8Qn11zkmiLtspFco3kGcdkrnEt22JZ42pNH/t/UpVp/X+c8QcH2Ntis2Yfhd0pYEK7HZwp9QkVj1ev1kZvCqUyuhe3495Q3futuZ8SB0Nv/GcnwBAN1VCzqv0itzi7yKhDx6+Slqa2/bvIeqTS+OIiMdlNu2xQbz740WVe3NJm87sewUGwDiWsIkmpZ9iP9yUjIC+fbmMeDhDf4t+RjJYZMlVx+k/+m//NVGJJzDcxHyRdNyAsy3RXzqEK5zLK7"
+  "signature": "tf92Te5V3OyYCQG07kMYkk6aTPZsF5jEiOXVMr9JAEbmlgtMVL3EY6TDiXNBlp8fhcPt59xMkk7T/nD/ENRz9NDnnE+oj6+cm0KYIkAW6bal95aRY0kIvpFy+MOe9rPqzExGiaxJESeReM48wCdsFUV/PuhueYHEKRpj0iuj/XYX8B9h+VAFXPcU9fkM3hT4ZPzGGSm016Xe+QfGttzbfrm1phfgo/Gt9lrWxe/54suvUDSE6HPv+4FcUgTcDIUnvJ8xzXQa1Aufphv1u7aX40nFA1HdBnVmSz1e2ivBAnvk8JVOE5b7fdcZo9ofRvRcJTKMLmPdSYibGQTWPBONzpIMj9/Oey1ndUiX0v+uNGjJCW/qwMOUTwHC/39iLzc7Cjch20jqJWSj4fwPAJjtpmXuQDF268mW2FlNAOpGmQ2ar793g58+iG9noTj7JZddEgfSe/hxFC1HygIpTypm0nebbqmvQf+wwFftcbPVM+K2bq46W4bDsabST9aFYNsF"
 }
