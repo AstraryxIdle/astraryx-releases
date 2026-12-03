@@ -9,13 +9,13 @@
   "channel": "beta",
   "notes": {
     "pt-BR": [
-      "Dungeons Infinitas entram em playtest com Skarnath e Nythor, arenas próprias, recompensas por andar, tickets e ranking com atualização a cada seis horas.",
+      "Cárcere Glacial e Abismo Sombrio estão disponíveis para todas as contas. Enfrente Skarnath e Nythor, conquiste brincos exclusivos e consulte o ranking atualizado a cada seis horas. Os tickets já estão na Loja.",
       "Kael e Nymeris ganharam sprites e habilidades renovados. Julgamento do Leão marca inimigos para a equipe e Ascensão Profana mantém o progresso entre as fases da campanha.",
       "Os chefes da campanha ganharam novas animações e efeitos. Encontros extras têm arenas próprias, e os inimigos dos Mundos 2 a 5 receberam ajustes de dificuldade.",
       "Atributos, Habilidades e a tela de Dungeons foram otimizados. Os ícones de status em combate ocupam menos espaço."
     ],
     "en": [
-      "Infinite Dungeons enter playtesting with Skarnath and Nythor, dedicated arenas, floor rewards, tickets, and rankings refreshed every six hours.",
+      "Glacial Prison and Shadow Abyss are open to every account. Face Skarnath and Nythor, earn exclusive earrings, and check the rankings every six hours. Tickets are available in the Shop.",
       "Kael and Nymeris have refreshed sprites and skills. Lion’s Judgment marks enemies for the party, and Profane Ascension carries progress between campaign stages.",
       "Campaign bosses have new animations and effects. Rare encounters have dedicated arenas, and enemy difficulty has been adjusted across Worlds 2–5.",
       "Attributes, Skills, and Dungeons have been optimized. In-battle status icons take up less space."
@@ -23,5 +23,5 @@
   },
   "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.9.0/Astraryx-Idle-v0.8.9.0-universal.apk",
   "signature_key_id": "astraryx_manifest_2026_11",
-  "signature": "pLRkunEL/B7hlYDs/9p+t5TE2TmqqG1of1gefp9jtYOhj9Fxc8pTEfneUPGrpxN5CqX023jc0miGxfxyOJUt3HuvVK0NePWQ1JjN+dbZ7J1zZEZmsYnrR8Lm3b0Katt0EFDsc9w6WKc6e5w5h2uf/hqp/fyO4S350h3wa0sMVCJQmm3v1RiwAdAO0E7GH/LlNRuXn2mfd7AXy/JDm+AZNAbN8gJMpBdCE1+UWVm/TZtj5xGoAGqQWDPRUluuezdMnLmaVrOYQyG3iavV0nkTlJiAoE2GXzB1UvH/Xe25YvZ7B2mpN8unuoaMxGV0mpIh0QM/KAK9VuzcAzmxrhgBpBwmhefVRu1n0kwqB59jgsEDU9B/DHQCSY8GDq6HMQZ7XugYR7bRSe0WZZJQqwZAWtY4P/62bmFTZ3lkAaveY3tkCAwUfTM5zsJNuoJXUBFam+Lv5reu1L8rFcDWfA+xXh5YJ0NLYf31mv8KgZ15pBeudyhsOxgKMY6IvUhJZqoS"
+  "signature": "MWYxPjCNjTTnb0wp73490nbwgiVdgVG1BKXbAJIcjpLS5pg0QZd9FEGlfU9BDPL/clcgaQF5aNAoF5RAI4mJZZj7pjaUmCztWOTqRg6rScslhkkTUqsZsb9sC91fb0+Zuof6+/lGQz1xF+KKifKz261b6owyLmG7Mdg+nFf14HDfDVMQWOs0eFm7lqjZnp9pgAX9tlZSQqBj3l+xJVSFZQ5Z853aaRXDtNEpQptstJZaTJei5lBTp1vZSNnLUd7dHbmJdRdyjeIKnEUOInxnuvc8QvcSE6ZePItH18q18zHmX2GcUhg23jxq+xkEf8gvpXUD9cFMws4OUeM57g/yh3odHBHJsDRF1kDHoGbfDKQkHNOdNf3zyv1vuWkEE92R+fSBr5iGUbEEqP7M2dhwDAbKxITae5tBimUIGBlwyJvDnYwbIcLdV/MJwo1z01cgLATPKWXgyi90wOBVfIFRkCYV0hVrXuKpDCClfaFETRSR6vwyTrG3sKMkj6m6LZHo"
 }
