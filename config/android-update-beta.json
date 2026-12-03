@@ -1,27 +1,25 @@
 {
-  "version": "0.8.9.2",
-  "version_code": 80902,
+  "version": "0.8.9.3",
+  "version_code": 80903,
   "package": "com.astraforge.idle",
-  "size_bytes": 569438828,
-  "sha256": "5944813f586e944f9d246013c900471520cedd4dc230f8c12203dba53b1ea94f",
+  "size_bytes": 569440244,
+  "sha256": "a52547f0812c376a811702db5aa8b6285ebb26bb7448196612072de955d776a8",
   "schema_version": 1,
   "enabled": true,
   "channel": "beta",
   "notes": {
     "pt-BR": [
-      "A troca de telas mantém a tela atual aberta enquanto o destino fica pronto. Toques seguidos levam à última aba escolhida.",
-      "Inventário, Heróis, Atributos, Habilidades, Forja e Correio atualizam somente os controles que mudaram durante as ações.",
-      "A campanha recupera equipes salvas com todos os heróis nocauteados. Foram reduzidas atualizações repetidas nas barras e nos indicadores de combate.",
-      "A Arena 5×5 e o Duelo 1×1 ganharam um coliseu noturno, retratos oficiais, novas molduras e controles próprios."
+      "O Duelo 1×1 busca adversários que ainda não escolheram um duelista, selecionando um herói elegível do elenco deles.",
+      "A Arena 5×5 preserva os bônus dos anéis de Grondar. Se uma busca falhar, as outras filas continuam disponíveis e uma partida já reservada pode ser retomada com o mesmo ticket.",
+      "Skarnath, Vaelkor e Nythor ganharam 20.000 de HP base, 150 de defesa física e mágica e 75 de ataque físico e mágico."
     ],
     "en": [
-      "The current screen stays open until the destination is ready. Repeated taps open the last selected tab.",
-      "Inventory, Heroes, Attributes, Skills, Forge and Mail refresh only the controls affected by an action.",
-      "The campaign recovers saved parties if all heroes were knocked out. Combat bars and indicators update with less redundant work.",
-      "The 5×5 Arena and 1×1 Duel have a nighttime coliseum, official portraits, new frames and their own controls."
+      "1×1 matchmaking can now find opponents who have not chosen a duelist yet by selecting an eligible hero from their roster.",
+      "The 5×5 Arena preserves Grondar ring bonuses. If a search fails, other queues stay available, and a reserved match can be resumed with the same ticket.",
+      "Skarnath, Vaelkor and Nythor gained 20,000 base HP, 150 physical and magic defense, and 75 physical and magic attack."
     ]
   },
-  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.9.2/Astraryx-Idle-v0.8.9.2-universal.apk",
+  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.9.3/Astraryx-Idle-v0.8.9.3-universal.apk",
   "signature_key_id": "astraryx_manifest_2026_11",
-  "signature": "tf92Te5V3OyYCQG07kMYkk6aTPZsF5jEiOXVMr9JAEbmlgtMVL3EY6TDiXNBlp8fhcPt59xMkk7T/nD/ENRz9NDnnE+oj6+cm0KYIkAW6bal95aRY0kIvpFy+MOe9rPqzExGiaxJESeReM48wCdsFUV/PuhueYHEKRpj0iuj/XYX8B9h+VAFXPcU9fkM3hT4ZPzGGSm016Xe+QfGttzbfrm1phfgo/Gt9lrWxe/54suvUDSE6HPv+4FcUgTcDIUnvJ8xzXQa1Aufphv1u7aX40nFA1HdBnVmSz1e2ivBAnvk8JVOE5b7fdcZo9ofRvRcJTKMLmPdSYibGQTWPBONzpIMj9/Oey1ndUiX0v+uNGjJCW/qwMOUTwHC/39iLzc7Cjch20jqJWSj4fwPAJjtpmXuQDF268mW2FlNAOpGmQ2ar793g58+iG9noTj7JZddEgfSe/hxFC1HygIpTypm0nebbqmvQf+wwFftcbPVM+K2bq46W4bDsabST9aFYNsF"
+  "signature": "IQFJDzUaXyWtECKSvvLLAiuD+U/jQtlF1JYgZ3b3RTZLFMGyJ0wbz05LrCgqDF+9lobYRXzddLaOQNDv2JjhJkVUrGQe9XeR6CtJJizx66AHiR3H3teq0DBM0tWzGP0RJYMBghuNL4UXtjdRySMNVDZ/Dgnrn09xRsVf9pvuo/OviK2IV8+AoPovFvpNtvcQPgAqmt8Irg56zZTd8xUPIniRNkGsMIdl/FaVpQrXnTf50kNucPoq9rwnfTtLxs1CfLuJtEWKLy6sLAc6zQCxLl8P0fbF2V0wkOb1pRopG7h1MzGvolIaZmCTneLCl6WM+u5WzntfI+aRcCdJx1s9Xq3XpYzP+2tveQDMNaS9dyNhaWCzBqxaY85QaPrXi0rhZeK9cZG3jfzlwQcO2bFRawAip3NX32J75sbSWbZagRCepbRSOhI2PUviBxizUy0x5I3NfqqCBH4twC8WJETHVspxt9L4XXx0GVvqkdVarMEbM5+XO+guils+qRb53Xuj"
 }
