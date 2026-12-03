@@ -1,27 +1,29 @@
 {
-  "version": "0.8.9.0",
-  "version_code": 80900,
+  "version": "0.8.9.1",
+  "version_code": 80901,
   "package": "com.astraforge.idle",
-  "size_bytes": 562289174,
-  "sha256": "4365c78a8ced5efc8f2d4fee40c0279cc892425d073e0cf10221b67a874113dc",
+  "size_bytes": 565708087,
+  "sha256": "6e430016d40de56a12049ee21cc168b7d62af08820563cd93bd1b5baa7fc27ea",
   "schema_version": 1,
   "enabled": true,
   "channel": "beta",
   "notes": {
     "pt-BR": [
-      "Cárcere Glacial e Abismo Sombrio estão disponíveis para todas as contas. Enfrente Skarnath e Nythor, conquiste brincos exclusivos e consulte o ranking atualizado a cada seis horas. Os tickets já estão na Loja.",
-      "Kael e Nymeris ganharam sprites e habilidades renovados. Julgamento do Leão marca inimigos para a equipe e Ascensão Profana mantém o progresso entre as fases da campanha.",
-      "Os chefes da campanha ganharam novas animações e efeitos. Encontros extras têm arenas próprias, e os inimigos dos Mundos 2 a 5 receberam ajustes de dificuldade.",
-      "Atributos, Habilidades e a tela de Dungeons foram otimizados. Os ícones de status em combate ocupam menos espaço."
+      "O Mundo Global recalcula menos dados a cada quadro, reduzindo o custo da simulação e do HUD durante a batalha.",
+      "Heróis, Inventário, Atributos, Habilidades, Forja e outras telas carregam recursos em segundo plano para reduzir os travamentos durante a navegação. O Correio reaproveita as prévias das mensagens.",
+      "Os três desafios das Dungeons Infinitas estão disponíveis para todas as contas. Vaelkor guarda a Câmara Primordial ao lado de Skarnath, no Cárcere Glacial, e Nythor, no Abismo Sombrio.",
+      "A renovação diária repõe as tentativas e preserva o maior andar de cada dungeon. A tela de vitória mostra o andar liberado, os saques e as tentativas restantes.",
+      "O Correio aceita tickets avulsos das Dungeons. Resgate os anexos da carta de presente para adicionar os tickets ao seu estoque."
     ],
     "en": [
-      "Glacial Prison and Shadow Abyss are open to every account. Face Skarnath and Nythor, earn exclusive earrings, and check the rankings every six hours. Tickets are available in the Shop.",
-      "Kael and Nymeris have refreshed sprites and skills. Lion’s Judgment marks enemies for the party, and Profane Ascension carries progress between campaign stages.",
-      "Campaign bosses have new animations and effects. Rare encounters have dedicated arenas, and enemy difficulty has been adjusted across Worlds 2–5.",
-      "Attributes, Skills, and Dungeons have been optimized. In-battle status icons take up less space."
+      "Global World recalculates less data each frame, reducing simulation and HUD work during battle.",
+      "Heroes, Inventory, Attributes, Skills, Forge and other screens load resources in the background to reduce navigation stalls. Mail reuses message previews.",
+      "All three Infinite Dungeon challenges are available to every account. Vaelkor guards the Primordial Chamber alongside Skarnath in the Glacial Prison and Nythor in the Shadow Abyss.",
+      "The daily reset restores attempts and preserves each dungeon’s highest floor. The victory screen shows the unlocked floor, loot and attempts remaining.",
+      "Mail can deliver Infinite Dungeon entry tickets. Claim the gift attachment to add the tickets to your balance."
     ]
   },
-  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.9.0/Astraryx-Idle-v0.8.9.0-universal.apk",
+  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.9.1/Astraryx-Idle-v0.8.9.1-universal.apk",
   "signature_key_id": "astraryx_manifest_2026_11",
-  "signature": "MWYxPjCNjTTnb0wp73490nbwgiVdgVG1BKXbAJIcjpLS5pg0QZd9FEGlfU9BDPL/clcgaQF5aNAoF5RAI4mJZZj7pjaUmCztWOTqRg6rScslhkkTUqsZsb9sC91fb0+Zuof6+/lGQz1xF+KKifKz261b6owyLmG7Mdg+nFf14HDfDVMQWOs0eFm7lqjZnp9pgAX9tlZSQqBj3l+xJVSFZQ5Z853aaRXDtNEpQptstJZaTJei5lBTp1vZSNnLUd7dHbmJdRdyjeIKnEUOInxnuvc8QvcSE6ZePItH18q18zHmX2GcUhg23jxq+xkEf8gvpXUD9cFMws4OUeM57g/yh3odHBHJsDRF1kDHoGbfDKQkHNOdNf3zyv1vuWkEE92R+fSBr5iGUbEEqP7M2dhwDAbKxITae5tBimUIGBlwyJvDnYwbIcLdV/MJwo1z01cgLATPKWXgyi90wOBVfIFRkCYV0hVrXuKpDCClfaFETRSR6vwyTrG3sKMkj6m6LZHo"
+  "signature": "NwwEw02EbFx4B3FVLCvuV2pm30DSsq7i39vZgwhSJoxbPiOdWlBcsYHkQkZssGSfTJlC0mE6Wv0QnwIVlzTMujfln+TPBo+8u/c9fe9lSGk5eGPz2ML59kaSIMi9u5YghX8nxKpZx6WHUf08Mb+n2rpQlJLoROJGe2azN58WB2Tpyc0rDIBBkZgMiAdJWZz3qBXFcn/nHxATAHj8UpAGYo0G9gsdKLWMmSXpKCh8uvzPHoggirCZUGE1DjLYebZGA8Qn11zkmiLtspFco3kGcdkrnEt22JZ42pNH/t/UpVp/X+c8QcH2Ntis2Yfhd0pYEK7HZwp9QkVj1ev1kZvCqUyuhe3495Q3futuZ8SB0Nv/GcnwBAN1VCzqv0itzi7yKhDx6+Slqa2/bvIeqTS+OIiMdlNu2xQbz740WVe3NJm87sewUGwDiWsIkmpZ9iP9yUjIC+fbmMeDhDf4t+RjJYZMlVx+k/+m//NVGJJzDcxHyRdNyAsy3RXzqEK5zLK7"
 }
