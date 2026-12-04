@@ -1,25 +1,25 @@
 {
-  "version": "0.8.9.3",
-  "version_code": 80903,
+  "version": "0.8.9.4",
+  "version_code": 80904,
   "package": "com.astraforge.idle",
-  "size_bytes": 569440244,
-  "sha256": "a52547f0812c376a811702db5aa8b6285ebb26bb7448196612072de955d776a8",
+  "size_bytes": 616002232,
+  "sha256": "aa168467c884749f8bc1dd42b1038c431082fbe2bfc9db165c65e86a33c24a84",
   "schema_version": 1,
   "enabled": true,
   "channel": "beta",
   "notes": {
     "pt-BR": [
-      "O Duelo 1×1 busca adversários que ainda não escolheram um duelista, selecionando um herói elegível do elenco deles.",
-      "A Arena 5×5 preserva os bônus dos anéis de Grondar. Se uma busca falhar, as outras filas continuam disponíveis e uma partida já reservada pode ser retomada com o mesmo ticket.",
-      "Skarnath, Vaelkor e Nythor ganharam 20.000 de HP base, 150 de defesa física e mágica e 75 de ataque físico e mágico."
+      "A loja oferece até cinco tickets extras de Masmorra Infinita por dia, por 100 gemas cada.",
+      "A Câmara Primordial concede anéis épicos de nível 10 a 40 e, a partir do andar 100, pode conceder o Anel do Guardião Primordial de nível 80 (0,1%). Os livros continuam disponíveis.",
+      "No atlas, gire o chefe e consulte o efeito e a recarga das habilidades."
     ],
     "en": [
-      "1×1 matchmaking can now find opponents who have not chosen a duelist yet by selecting an eligible hero from their roster.",
-      "The 5×5 Arena preserves Grondar ring bonuses. If a search fails, other queues stay available, and a reserved match can be resumed with the same ticket.",
-      "Skarnath, Vaelkor and Nythor gained 20,000 base HP, 150 physical and magic defense, and 75 physical and magic attack."
+      "Buy up to five extra Infinite Dungeon tickets each day for 100 gems each.",
+      "The Primordial Chamber drops level 10–40 epic rings. From floor 100 it also has a 0.1% chance to drop the level 80 Primordial Guardian Ring. Ascension books remain available.",
+      "Rotate bosses in the atlas and inspect their skill effects and cooldowns."
     ]
   },
-  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.9.3/Astraryx-Idle-v0.8.9.3-universal.apk",
+  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.9.4/Astraryx-Idle-v0.8.9.4-universal.apk",
   "signature_key_id": "astraryx_manifest_2026_11",
-  "signature": "IQFJDzUaXyWtECKSvvLLAiuD+U/jQtlF1JYgZ3b3RTZLFMGyJ0wbz05LrCgqDF+9lobYRXzddLaOQNDv2JjhJkVUrGQe9XeR6CtJJizx66AHiR3H3teq0DBM0tWzGP0RJYMBghuNL4UXtjdRySMNVDZ/Dgnrn09xRsVf9pvuo/OviK2IV8+AoPovFvpNtvcQPgAqmt8Irg56zZTd8xUPIniRNkGsMIdl/FaVpQrXnTf50kNucPoq9rwnfTtLxs1CfLuJtEWKLy6sLAc6zQCxLl8P0fbF2V0wkOb1pRopG7h1MzGvolIaZmCTneLCl6WM+u5WzntfI+aRcCdJx1s9Xq3XpYzP+2tveQDMNaS9dyNhaWCzBqxaY85QaPrXi0rhZeK9cZG3jfzlwQcO2bFRawAip3NX32J75sbSWbZagRCepbRSOhI2PUviBxizUy0x5I3NfqqCBH4twC8WJETHVspxt9L4XXx0GVvqkdVarMEbM5+XO+guils+qRb53Xuj"
+  "signature": "G4K1xKoff9zBsI900qvYwIzqYx2g32rshHjguXvHOqsY7Qb7iV94Ec8P2W3M4fnJ1BpJc8OEBBUQEJ496xYjJiYx5i/xX+SLWTomyQGNfuWjOH1QupVTkn5StGebOY3UE1/zsVwAmOi8R0c0eL9xjkmQJWb7gqkQbE92txVQYFT8jZRi1PgI5xbGTf+vZvyPfzNaSSox8i3XgxTrk9u0PkRiEjeWbvj0TZKRfH49//UbpMPkM0phPpCCqx9I3GcCJ1EWVUB7LU+u5BEVGU83AR5UrzpfEzidV5L95vlAaKIrbkvwPFcFaSaAf2b5h72+oD0XPQBpsS4ckcY/fNwquUDF5P5Nns3KMcuLrAWbZGHYh39X9XPRfwsSjXE+9iWuR24c3dI7zDl/U7kzAm1OwLSmbg41XjtRP5uWWDQDZr35g6Qwfs4wI0usU2mqVyi8jGNv7RGE0C24PLbxSYqAcOlf6GZ3nYmCAClbevG7L91RtY2MTgR7/Iw2wOIwQXeS"
 }
