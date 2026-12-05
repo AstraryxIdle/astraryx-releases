@@ -1,25 +1,25 @@
 {
-  "version": "0.8.9.6",
-  "version_code": 80906,
+  "version": "0.8.9.7",
+  "version_code": 80907,
   "package": "com.astraforge.idle",
-  "size_bytes": 625886681,
-  "sha256": "94f802f6ba767c689f5a016f1450544b5e894e9290e7033cae8a7946447f0d61",
+  "size_bytes": 625911462,
+  "sha256": "d9efbf7644496a39a3f56e6facd5786600c0fdfb45c04ae530b02d23a2672dfa",
   "schema_version": 1,
   "enabled": true,
   "channel": "beta",
   "notes": {
     "pt-BR": [
-      "Na tela de Heróis, os atalhos Formação, Atributos e Habilidades toleram pequenos movimentos do dedo e mostram quando a tela está carregando.",
-      "A ficha mantém o herói e a posição da rolagem ao voltar desses atalhos.",
-      "Nerissa e Kharun aparecem com seus sprites de corpo inteiro na Formação."
+      "Formação e Atributos carregam com menos trabalho ao abrir pela ficha de Heróis.",
+      "O Inventário responde mais rápido ao equipar brincos das Dungeons Infinitas.",
+      "Presente no correio: 500 gemas e 5 tickets de Masmorra Infinita."
     ],
     "en": [
-      "On the Heroes screen, Formation, Attributes and Skills accept slight finger movement and show when a screen is loading.",
-      "The hero profile keeps its selected hero and scroll position when returning from these shortcuts.",
-      "Nerissa and Kharun use their full-body sprites in Formation."
+      "Formation and Attributes now do less work when opened from Heroes.",
+      "Equipping Infinite Dungeon earrings in the Inventory is more responsive.",
+      "Mailbox gift: 500 gems and 5 Infinite Dungeon tickets."
     ]
   },
-  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.9.6/Astraryx-Idle-v0.8.9.6-universal.apk",
+  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.9.7/Astraryx-Idle-v0.8.9.7-universal.apk",
   "signature_key_id": "astraryx_manifest_2026_11",
-  "signature": "OCBQvr/mhMw49nmRYhFMYKXHOfDEk6+FXZBNP9k9/QmJbsgOsq11x1KRe2tdYvDz4Q1kTjW6ER6OQa2M/TENFFg+HcV89oo4nMSEQM8gB4B9fcAsidKYv78XzkIQX5Pp6IjSYhZUmr8JCM/V0Ko+5wtU/1ip/QrPtZ1uWuqIopVtFR536rYlTC7UYGeSHmRtRmiJ5qoCMkzSXa5gRk/QS5zCTNoMdxrMbyhsyQzUACIF3Hiiqfg6E+umEQp5ZBns6TnqQVWJ8cQW8fwAQSJBJ/6qqKjxdS6C97dDy8u7HRQv+48gjR03As6lxNnDMwlhV7fcoTwvZtM64fZaEBrvyeUCDHUMOIc23oRu1k+oloDhRvuJP3ADVj+MutskjJx5t1p9pPb6jqsEoeOlFjxrlr2r3tCYIZIDrKtUv0KsReHHF/dS5hSQzGe3WjpMOPk83RlSLSgv96J4xljnNwt6VQ3HH2mwbZ5rh8Or0lFZ8zHemOANGkiuAcQVZ6L04AQc"
+  "signature": "FGe2Nqey841y/0Wx9LGz4w66V6N8f+/f/DFuK99USo2FKLT9iwI0yAY4mVU5bJmoAiUeg/Y71dg25JLvtUXCXnb+5T2jz+y2IEr7nKmDy3EVaSf8XZHiEjn1EtalyE5Ewbbi31pPaewIMLUZ/AE+/RwF9jOU+uEMgQSlWaB53cNcI2KMnWJvhRE5TPqhgUE5rwfB7dyOxthjg2bL2oCqwY59MiaNlqvImz28EypAJ8txizwntYr1OLAujnAnbNw2ZjtOSx71XH2edSNJHOU8s2t0JmvyNfAxkc21oCbGUu8VRxZ0tRsg+K69pt4KvweE72EWCFDJvpZqROHqlZ8vywEKrmew+28FERXxHMCyuiyuSULmY1j5PzyVyADo9evg6ujKDaxcEVksgeDPav59jgQnT236ZJe1BpV+DSs1SgPT4FeJiPCROu9Oiv9p9PsDimkAt6IJ3ohlM9kfkKAlfL2n9luQEqY6EDd4HaRT3Qq+7j/P9UjqwHZ+MQu0ezN2"
 }
