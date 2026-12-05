@@ -1,25 +1,25 @@
 {
-  "version": "0.8.9.5",
-  "version_code": 80905,
+  "version": "0.8.9.6",
+  "version_code": 80906,
   "package": "com.astraforge.idle",
-  "size_bytes": 625885369,
-  "sha256": "77119e51bc538aa7c9aef28ec103c5d0f91b655ce9706302d8df74c0ec5ed471",
+  "size_bytes": 625886681,
+  "sha256": "94f802f6ba767c689f5a016f1450544b5e894e9290e7033cae8a7946447f0d61",
   "schema_version": 1,
   "enabled": true,
   "channel": "beta",
   "notes": {
     "pt-BR": [
-      "Na Grande Têmpera, consulte o progresso da têmpera logo abaixo do refinamento e troque de herói ou equipamento na mesma tela.",
-      "No Atlas dos Mundos, confira os atributos e as recargas dos chefes antes da luta. Chefes da campanha ganharam reforços de ataque, defesa ou vida conforme o encontro.",
-      "Nas Dungeons Infinitas, o intervalo base entre ataques de Skarnath passa a 1,55 s, o de Nythor a 1,85 s e o de Vaelkor a 2,00 s."
+      "Na tela de Heróis, os atalhos Formação, Atributos e Habilidades toleram pequenos movimentos do dedo e mostram quando a tela está carregando.",
+      "A ficha mantém o herói e a posição da rolagem ao voltar desses atalhos.",
+      "Nerissa e Kharun aparecem com seus sprites de corpo inteiro na Formação."
     ],
     "en": [
-      "In the Grand Tempering forge, check tempering progress below refinement and switch heroes or equipment on the same screen.",
-      "Inspect boss stats and cooldowns in the World Atlas. Campaign bosses gain attack, defense or health depending on the encounter.",
-      "Base attack intervals in Infinite Dungeons are now 1.55 seconds for Skarnath, 1.85 for Nythor and 2.00 for Vaelkor."
+      "On the Heroes screen, Formation, Attributes and Skills accept slight finger movement and show when a screen is loading.",
+      "The hero profile keeps its selected hero and scroll position when returning from these shortcuts.",
+      "Nerissa and Kharun use their full-body sprites in Formation."
     ]
   },
-  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.9.5/Astraryx-Idle-v0.8.9.5-universal.apk",
+  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.9.6/Astraryx-Idle-v0.8.9.6-universal.apk",
   "signature_key_id": "astraryx_manifest_2026_11",
-  "signature": "w9hu7KXB+n6XlPjgmoDj+gdTTVCFMPghF5Z2Uyx5UtLyWkKTRfS+JqR1TPKovgaVlj0lr8a5+9qrDpLGW3MzNXQZqFn8z+TlYyjs8uDLv+50JlzQGApvlZ533BxwB9+vJBRzw7xB6ixMD19AAqXgl32AzDWKnecjA+E5x+BlO5Aa2/JjOwDd0rRVbcsvSOQXf08hTgQjI1qQnrosie8ogqnqv5M8ru9v7Z1RhXgAdOZk0eBt4c+utREJlLC0Q1Su2+AJDzAJ7/7xenvx6eNs14DpaesmFGffv2wL3JnumrkUhoxwkXlV88pDHUHmZfu4CuPi2y5lGaMrm2unwB8ao7vHMDlUV5oPLXgBFR2Lbvvod2MRsXU2+yzuocsZAaKj2pYzEpbwcpfW+1NkDX/vQGo0H1R1t+2OEVygzkkuOOPl2+SfdVbB25+i2ANUqmLj6n6qMehfvdgN9iMdWNFnhxtPegMOlj58dn9JWNWO5sQion1S/MK14RIKELQmyYw6"
+  "signature": "OCBQvr/mhMw49nmRYhFMYKXHOfDEk6+FXZBNP9k9/QmJbsgOsq11x1KRe2tdYvDz4Q1kTjW6ER6OQa2M/TENFFg+HcV89oo4nMSEQM8gB4B9fcAsidKYv78XzkIQX5Pp6IjSYhZUmr8JCM/V0Ko+5wtU/1ip/QrPtZ1uWuqIopVtFR536rYlTC7UYGeSHmRtRmiJ5qoCMkzSXa5gRk/QS5zCTNoMdxrMbyhsyQzUACIF3Hiiqfg6E+umEQp5ZBns6TnqQVWJ8cQW8fwAQSJBJ/6qqKjxdS6C97dDy8u7HRQv+48gjR03As6lxNnDMwlhV7fcoTwvZtM64fZaEBrvyeUCDHUMOIc23oRu1k+oloDhRvuJP3ADVj+MutskjJx5t1p9pPb6jqsEoeOlFjxrlr2r3tCYIZIDrKtUv0KsReHHF/dS5hSQzGe3WjpMOPk83RlSLSgv96J4xljnNwt6VQ3HH2mwbZ5rh8Or0lFZ8zHemOANGkiuAcQVZ6L04AQc"
 }
