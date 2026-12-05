@@ -1,25 +1,25 @@
 {
-  "version": "0.8.9.4",
-  "version_code": 80904,
+  "version": "0.8.9.5",
+  "version_code": 80905,
   "package": "com.astraforge.idle",
-  "size_bytes": 616002232,
-  "sha256": "aa168467c884749f8bc1dd42b1038c431082fbe2bfc9db165c65e86a33c24a84",
+  "size_bytes": 625885369,
+  "sha256": "77119e51bc538aa7c9aef28ec103c5d0f91b655ce9706302d8df74c0ec5ed471",
   "schema_version": 1,
   "enabled": true,
   "channel": "beta",
   "notes": {
     "pt-BR": [
-      "A loja oferece até cinco tickets extras de Masmorra Infinita por dia, por 100 gemas cada.",
-      "A Câmara Primordial concede anéis épicos de nível 10 a 40 e, a partir do andar 100, pode conceder o Anel do Guardião Primordial de nível 80 (0,1%). Os livros continuam disponíveis.",
-      "No atlas, gire o chefe e consulte o efeito e a recarga das habilidades."
+      "Na Grande Têmpera, consulte o progresso da têmpera logo abaixo do refinamento e troque de herói ou equipamento na mesma tela.",
+      "No Atlas dos Mundos, confira os atributos e as recargas dos chefes antes da luta. Chefes da campanha ganharam reforços de ataque, defesa ou vida conforme o encontro.",
+      "Nas Dungeons Infinitas, o intervalo base entre ataques de Skarnath passa a 1,55 s, o de Nythor a 1,85 s e o de Vaelkor a 2,00 s."
     ],
     "en": [
-      "Buy up to five extra Infinite Dungeon tickets each day for 100 gems each.",
-      "The Primordial Chamber drops level 10–40 epic rings. From floor 100 it also has a 0.1% chance to drop the level 80 Primordial Guardian Ring. Ascension books remain available.",
-      "Rotate bosses in the atlas and inspect their skill effects and cooldowns."
+      "In the Grand Tempering forge, check tempering progress below refinement and switch heroes or equipment on the same screen.",
+      "Inspect boss stats and cooldowns in the World Atlas. Campaign bosses gain attack, defense or health depending on the encounter.",
+      "Base attack intervals in Infinite Dungeons are now 1.55 seconds for Skarnath, 1.85 for Nythor and 2.00 for Vaelkor."
     ]
   },
-  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.9.4/Astraryx-Idle-v0.8.9.4-universal.apk",
+  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.9.5/Astraryx-Idle-v0.8.9.5-universal.apk",
   "signature_key_id": "astraryx_manifest_2026_11",
-  "signature": "G4K1xKoff9zBsI900qvYwIzqYx2g32rshHjguXvHOqsY7Qb7iV94Ec8P2W3M4fnJ1BpJc8OEBBUQEJ496xYjJiYx5i/xX+SLWTomyQGNfuWjOH1QupVTkn5StGebOY3UE1/zsVwAmOi8R0c0eL9xjkmQJWb7gqkQbE92txVQYFT8jZRi1PgI5xbGTf+vZvyPfzNaSSox8i3XgxTrk9u0PkRiEjeWbvj0TZKRfH49//UbpMPkM0phPpCCqx9I3GcCJ1EWVUB7LU+u5BEVGU83AR5UrzpfEzidV5L95vlAaKIrbkvwPFcFaSaAf2b5h72+oD0XPQBpsS4ckcY/fNwquUDF5P5Nns3KMcuLrAWbZGHYh39X9XPRfwsSjXE+9iWuR24c3dI7zDl/U7kzAm1OwLSmbg41XjtRP5uWWDQDZr35g6Qwfs4wI0usU2mqVyi8jGNv7RGE0C24PLbxSYqAcOlf6GZ3nYmCAClbevG7L91RtY2MTgR7/Iw2wOIwQXeS"
+  "signature": "w9hu7KXB+n6XlPjgmoDj+gdTTVCFMPghF5Z2Uyx5UtLyWkKTRfS+JqR1TPKovgaVlj0lr8a5+9qrDpLGW3MzNXQZqFn8z+TlYyjs8uDLv+50JlzQGApvlZ533BxwB9+vJBRzw7xB6ixMD19AAqXgl32AzDWKnecjA+E5x+BlO5Aa2/JjOwDd0rRVbcsvSOQXf08hTgQjI1qQnrosie8ogqnqv5M8ru9v7Z1RhXgAdOZk0eBt4c+utREJlLC0Q1Su2+AJDzAJ7/7xenvx6eNs14DpaesmFGffv2wL3JnumrkUhoxwkXlV88pDHUHmZfu4CuPi2y5lGaMrm2unwB8ao7vHMDlUV5oPLXgBFR2Lbvvod2MRsXU2+yzuocsZAaKj2pYzEpbwcpfW+1NkDX/vQGo0H1R1t+2OEVygzkkuOOPl2+SfdVbB25+i2ANUqmLj6n6qMehfvdgN9iMdWNFnhxtPegMOlj58dn9JWNWO5sQion1S/MK14RIKELQmyYw6"
 }
