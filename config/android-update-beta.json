@@ -1,23 +1,29 @@
 {
-  "version": "0.8.9.8",
-  "version_code": 80908,
+  "version": "0.8.9.9",
+  "version_code": 80909,
   "package": "com.astraforge.idle",
-  "size_bytes": 625914510,
-  "sha256": "d2e5b615c464bd6e077fbe5c23c6849f0d6addeb5e1dd7dba5f137caa8a057c8",
+  "size_bytes": 634331672,
+  "sha256": "9320c8b78931c00a8ace5f3a4fdc461b6adb79a127bafbc6b86a83ce05d84fa9",
   "schema_version": 1,
   "enabled": true,
   "channel": "beta",
   "notes": {
     "pt-BR": [
-      "A campanha prepara os recursos visuais com antecedência durante a troca de fase.",
-      "Pré-visualizações de heróis foram corrigidas."
+      "O Inventário mantém suas dimensões ao equipar e reciclar. As listas continuam rolando por gesto, com as barras ocultas.",
+      "A Loja abre mais rápido e o jogo faz menos trabalho repetido no combate e na sincronização.",
+      "O apelido inicial é escolhido no login. O Correio atual e a troca de apelido continuam disponíveis.",
+      "O jogo agora usa 1× e 1,5× como velocidades gratuitas e 2× com passe ativo.",
+      "Ceryndra ganhou novas poses e cristais. A Rainha do Abismo usa ataques aquáticos, e os ícones de equipamento passaram por revisão."
     ],
     "en": [
-      "Campaign battles prepare visual resources ahead of stage transitions.",
-      "Hero previews have been corrected."
+      "The inventory keeps its layout when equipping or recycling gear. Lists still scroll by gesture with the bars hidden.",
+      "The shop opens faster, with less repeated work during combat and cloud sync.",
+      "Choose your first nickname at login. Mail and nickname changes remain available.",
+      "Combat now offers 1× and 1.5× speeds for free, and 2× with an active pass.",
+      "Ceryndra has new poses and crystals. The Abyss Queen uses water attacks, and equipment icons have been refined."
     ]
   },
-  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.9.8/Astraryx-Idle-v0.8.9.8-universal.apk",
+  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.9.9/Astraryx-Idle-v0.8.9.9-universal.apk",
   "signature_key_id": "astraryx_manifest_2026_11",
-  "signature": "EHDKJTlvaEawiF5F8eshgwMA94J68ahbsrjXh1lbH4xIT9SRLWAn9lK757AaDEXAYN3Gyp8JzGInC2Msn8zlzOEgt1g4ESzo6EhZeVz0L5QZJ/OVH0p/i2/WJ+Pj6lf8QHEQbOTHF+7324NxSpDkxpXLHiEgIpR8ONeJji4WFGevjsMTMYODFM4ETMJzqirzvpUlKGnUU915VvRTTERg/+uL4axBjk9nCCQTEtB0OLSyb8xYzvRNFDUw1t40Q04dggGHTyjCdh96SQuGCtiqQ+HTJj2Th5U6Muh7McbJc/Vq94DsDozlxPkT5SHHyDDGzwczQvrabO5Q71qAAfMGzW9rMlKBxFota6EPrkjuskGLuG/uUkhhuS3zqK/c29t+qVfXRESFJfPpgONQENKtOqEs8gGb4HUE+3xPeLBpTXrUM3vyS11ziHgBs+fhCtTYDRanK4ZFkuSl8oBDV+KDdYoBCOU9Tee+yj4MuIe5zRTKv6NkgiLQuurYXOZQezon"
+  "signature": "AVPcFoSv0EEWX9DqLk41AM8eK4NM28KuDv8InL66I4LfxQTqjGmz3A7QWoNOLxj6gXRPDxxiE0/fmEPe3U/Fp1K4uScvdMSPSWDY/gkCsmdQ7pRhdIZRjfCjSnEAR1lWvylaesaclD0A+Bblqf5+ZwDncYdHW6ANGPUelhkJ9geciiIcS8FSHzO5Oa4rCmfrz5AhIZBGWXwZ3KxeZQ2i2XzwObLbMgqFhn9pgT46VsPbwVNB5TexNTl3FpP19R2pjvQDNCOr1Q+m/j6IkKdjmK+mQ7VLCM4qx9ApMICoVIEqp8+r/G63N6997PZvMHagQiTaMX/aq4mPg/lqzR2CZ+pASD+hHvyJ45laDy8VpAwS0hCDPeHngnBazJZ6Lc97aEW16m6UPgfwQivYYyj+pm55Xd/NA5uHG1KymZWfhTJJR2wG5DXY4Nzkz7yTOpHf3oiIYMayopY4yu8a/hjTsE5ATdt5fyU47uxklXSE5JKwP+k8ju7JuX+c/AwwCSiq"
 }
