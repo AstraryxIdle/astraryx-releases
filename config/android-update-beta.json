@@ -1,29 +1,21 @@
 {
-  "version": "0.8.9.9",
-  "version_code": 80909,
+  "version": "0.8.9.10",
+  "version_code": 80910,
   "package": "com.astraforge.idle",
-  "size_bytes": 634331672,
-  "sha256": "9320c8b78931c00a8ace5f3a4fdc461b6adb79a127bafbc6b86a83ce05d84fa9",
+  "size_bytes": 756316446,
+  "sha256": "10acd5c12aa354020451df7649dc656613d35fcc740849f3ed9e464023907337",
   "schema_version": 1,
   "enabled": true,
   "channel": "beta",
   "notes": {
     "pt-BR": [
-      "O Inventário mantém suas dimensões ao equipar e reciclar. As listas continuam rolando por gesto, com as barras ocultas.",
-      "A Loja abre mais rápido e o jogo faz menos trabalho repetido no combate e na sincronização.",
-      "O apelido inicial é escolhido no login. O Correio atual e a troca de apelido continuam disponíveis.",
-      "O jogo agora usa 1× e 1,5× como velocidades gratuitas e 2× com passe ativo.",
-      "Ceryndra ganhou novas poses e cristais. A Rainha do Abismo usa ataques aquáticos, e os ícones de equipamento passaram por revisão."
+      "Sair da conta está no menu da bússola, abaixo de Correio. O jogo grava o progresso e volta ao login."
     ],
     "en": [
-      "The inventory keeps its layout when equipping or recycling gear. Lists still scroll by gesture with the bars hidden.",
-      "The shop opens faster, with less repeated work during combat and cloud sync.",
-      "Choose your first nickname at login. Mail and nickname changes remain available.",
-      "Combat now offers 1× and 1.5× speeds for free, and 2× with an active pass.",
-      "Ceryndra has new poses and crystals. The Abyss Queen uses water attacks, and equipment icons have been refined."
+      "Sign out is in the compass menu, below Mail. The game saves your progress and returns to sign-in."
     ]
   },
-  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.9.9/Astraryx-Idle-v0.8.9.9-universal.apk",
+  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.9.10/Astraryx-Idle-v0.8.9.10-universal.apk",
   "signature_key_id": "astraryx_manifest_2026_11",
-  "signature": "AVPcFoSv0EEWX9DqLk41AM8eK4NM28KuDv8InL66I4LfxQTqjGmz3A7QWoNOLxj6gXRPDxxiE0/fmEPe3U/Fp1K4uScvdMSPSWDY/gkCsmdQ7pRhdIZRjfCjSnEAR1lWvylaesaclD0A+Bblqf5+ZwDncYdHW6ANGPUelhkJ9geciiIcS8FSHzO5Oa4rCmfrz5AhIZBGWXwZ3KxeZQ2i2XzwObLbMgqFhn9pgT46VsPbwVNB5TexNTl3FpP19R2pjvQDNCOr1Q+m/j6IkKdjmK+mQ7VLCM4qx9ApMICoVIEqp8+r/G63N6997PZvMHagQiTaMX/aq4mPg/lqzR2CZ+pASD+hHvyJ45laDy8VpAwS0hCDPeHngnBazJZ6Lc97aEW16m6UPgfwQivYYyj+pm55Xd/NA5uHG1KymZWfhTJJR2wG5DXY4Nzkz7yTOpHf3oiIYMayopY4yu8a/hjTsE5ATdt5fyU47uxklXSE5JKwP+k8ju7JuX+c/AwwCSiq"
+  "signature": "QmDKnAzcaM3uLW+QdhavsHHBZLNfBkbC8uNOZ8+Op9PS956Tsv5L1Y58trnEOVYE0rN5M5i4EBCLlpemSXZHdiol/F6N9ug85u6ZvvbGyLOc6DOgRj4B+lCtVgQQa+07POUaCny0/bSbK1rHA+MfEsOIj1rUwbVxhwyUKk4Y9U6HcZWQFY1YTvrDOr6qas0HOPzA76Gu5GuRCJ/BmUpNzNRRM5+pCKuXX/RcXo+82maxv/Sedm/MKQDoePLEvni5pdlhmdgF7EDFaphjcEe5jcl6wJsVBXduHejt6f9EnMyHpPnPpBH6iKpHmDOcA/a5MaT+lXgOlLR0o7o43PyBxQaQxh6FuXYLMl7z3rGDz7OvkZRPqByEZI0//LwDeXovkP/hxH3IWBS4lV/635UwBSg4hNEwxx5IG1iuWNoL2MiDwGTTgayI8/v6F1nb44JPfaVyMZ0qGtApQKNrs54g54DFJN2vF0TXoQbPhGCoCfgjWoYMRS6x6+Qb6+nEfqTm"
 }
