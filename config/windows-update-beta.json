@@ -3,24 +3,26 @@
   "enabled": true,
   "channel": "beta",
   "package": "astraryx_idle_windows_x64",
-  "version": "0.8.9.10",
+  "version": "0.9.0",
   "installer_revision": 1,
-  "version_code": 533390,
-  "size_bytes": 1019953152,
-  "sha256": "e55257d31b90d2bce6e4d3569c58f9bef542fb697cf46de2857b6a7876b494e6",
-  "msi_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.8.9.10/Astraryx-Idle-v0.8.9.10-Setup-x64-r1.msi",
+  "version_code": 589826,
+  "size_bytes": 1026310144,
+  "sha256": "72c5fd55fb5318e0f44b5cb3cf72d537dfa7971db84a2cdbe5befc6e5b2fbaee",
+  "msi_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.9.0/Astraryx-Idle-v0.9.0-Setup-x64-r1.msi",
   "notes": {
     "pt-BR": [
-      "Sair da conta está no menu da bússola, abaixo de Correio. O jogo grava o progresso e volta ao login.",
-      "O Windows ganhou um novo ícone de Mira com cantos transparentes.",
-      "No Windows, Atualizar e reabrir instala novas versões pelo MSI com um clique."
+      "O Diário de Missões tem seis abas e novas rotações Diárias, Semanais e Mensais.",
+      "O Perfil ganhou 123 séries de Conquistas, títulos, brasões e personalização.",
+      "Chat global em Mundo, Medalhas PvP e novo Resumo da tentativa de Grondar.",
+      "Dungeons Infinitas podem conceder retratos raros. Ascensões, saque e inimigos receberam ajustes."
     ],
     "en": [
-      "Sign out is in the compass menu, below Mail. The game saves your progress and returns to sign-in.",
-      "Windows has a new Mira icon with transparent corners.",
-      "On Windows, Update and relaunch installs new versions through the MSI in one click."
+      "The Mission Journal has six tabs and new daily, weekly and monthly rotations.",
+      "The Profile gains 123 achievement series, titles, crests and customization.",
+      "Global chat in World, PvP Medals and a new Grondar attempt summary.",
+      "Infinite Dungeons can drop rare portraits. Ascensions, loot and enemies received balance changes."
     ]
   },
   "signature_key_id": "astraryx_manifest_2026_11",
-  "signature": "KJWN3LkU20+EbTMVQyfy5HZ6NtbJFvNv4P6FOCq0VSJu4EzgXj2YG/sa/3QTmRpMnaVz3jO4Vnl1539wR2SXuyqS2mUIjXb4Scr+rYhnv2zhVBYV3vZzrlBagk4zb4EZvzv1QNVqyjZxMivQsIb5bDg82NdVLwgvtCXhL+L0MjmHMN+eY97yY1EKVuYxP2w1jQM+duH7iIvGMFSzsxkdrCwueN3MStrLBi5yY4R7vwA7CPESDIa8u0d48B1Pb+jpEJiSqO9Y96ozTtXhzfAQD7HNFNaCrjoCBpT5/X/GnFLhK3wKxbaStafbnzN8An69nP3HdUPcZjV81vFmRnwMmn+YMP7o8+zhorYwDxiObDSzjoAyxqJzgOdudqZoayBKHn3gYqJsXVXlJy6QhskC8HqLlcuTKDK2lZkaJYzuIYj4bPxzwsQHSjJDG5vSSdkGjJlLW9Fr08EK2QGaXPW8kLap+Kf38Qk7O/mZry1tKN+Wtb6KMMyfYlhevmFsr5fO"
+  "signature": "tucC36ngDbllNcUTdHgRCa/Uvm6OoW1q2mmK4OPnHsrR+IVMyao0O1HcugLZT+KQgW65n4WCb5jaLd8susSsRAvQu7MTOYDlqYTzuFbEqGHZb6X0gwJRzseNtA7uYj6yn7XEYuWdFt+FAG7zfknmw3LdV1C51CeBVsD6F4c4VyT0aknHhuEqSzDgJM7yeblqwHyhObuOmPRC99zPap+ji6RD0sQTj1dm2mrb40R8p0HNvTv+DMZxSfwvzlhC7Fi4jrgHPg3RYhwTsRgXkHOOpkg+/JhuZAHdtpFUOUM6oF195/uni30jzYSPK9wOb97nv4RX84fM5KjCKD2VOF0iSd4z6JdVVbXsle4r6hgE+m3/s/kZvHegPw0F7n3xkvM/qUxq9q0qeaO+me+DW0HAROyT2QgtzuDQcZNnM0e6ulMYgcryzdy3hVyXv8YbQ+9mVykU3cJ9DRvMbAd177Y7fwDEr/Q2hJibx5wGm79SUAYcnC+01G+/GwWmeQstuKP2"
 }
