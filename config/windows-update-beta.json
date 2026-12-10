@@ -4,25 +4,25 @@
   "channel": "beta",
   "package": "astraryx_idle_windows_x64",
   "version": "0.9.0",
-  "installer_revision": 1,
-  "version_code": 589826,
+  "installer_revision": 2,
+  "version_code": 589827,
   "size_bytes": 1026310144,
-  "sha256": "72c5fd55fb5318e0f44b5cb3cf72d537dfa7971db84a2cdbe5befc6e5b2fbaee",
-  "msi_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.9.0/Astraryx-Idle-v0.9.0-Setup-x64-r1.msi",
+  "sha256": "625a8f8e6831c18b5cef19bd52d5374d3a1d608419b5c1e6702d84c3f345ed58",
+  "msi_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.9.0/Astraryx-Idle-v0.9.0-Setup-x64-r2.msi",
   "notes": {
     "pt-BR": [
-      "O Diário de Missões tem seis abas e novas rotações Diárias, Semanais e Mensais.",
-      "O Perfil ganhou 123 séries de Conquistas, títulos, brasões e personalização.",
-      "Chat global em Mundo, Medalhas PvP e novo Resumo da tentativa de Grondar.",
-      "Dungeons Infinitas podem conceder retratos raros. Ascensões, saque e inimigos receberam ajustes."
+      "O atualizador do Windows usa o caminho do instalador no formato nativo e abre a nova revisão após instalar.",
+      "O texto do aviso de atualização ganhou nitidez e tamanho nas janelas menores.",
+      "A moldura do Perfil foi recortada e os atalhos da campanha ficam ocultos atrás do painel.",
+      "Se a revisão anterior interromper a instalação, baixe e execute o instalador pelo site oficial."
     ],
     "en": [
-      "The Mission Journal has six tabs and new daily, weekly and monthly rotations.",
-      "The Profile gains 123 achievement series, titles, crests and customization.",
-      "Global chat in World, PvP Medals and a new Grondar attempt summary.",
-      "Infinite Dungeons can drop rare portraits. Ascensions, loot and enemies received balance changes."
+      "The Windows updater uses the native installer path and opens the new revision after installation.",
+      "Update text is sharper and larger in smaller windows.",
+      "The Profile frame has clean edges and hides the campaign shortcuts behind the panel.",
+      "If the previous revision interrupts installation, download and run the installer from the official site."
     ]
   },
   "signature_key_id": "astraryx_manifest_2026_11",
-  "signature": "tucC36ngDbllNcUTdHgRCa/Uvm6OoW1q2mmK4OPnHsrR+IVMyao0O1HcugLZT+KQgW65n4WCb5jaLd8susSsRAvQu7MTOYDlqYTzuFbEqGHZb6X0gwJRzseNtA7uYj6yn7XEYuWdFt+FAG7zfknmw3LdV1C51CeBVsD6F4c4VyT0aknHhuEqSzDgJM7yeblqwHyhObuOmPRC99zPap+ji6RD0sQTj1dm2mrb40R8p0HNvTv+DMZxSfwvzlhC7Fi4jrgHPg3RYhwTsRgXkHOOpkg+/JhuZAHdtpFUOUM6oF195/uni30jzYSPK9wOb97nv4RX84fM5KjCKD2VOF0iSd4z6JdVVbXsle4r6hgE+m3/s/kZvHegPw0F7n3xkvM/qUxq9q0qeaO+me+DW0HAROyT2QgtzuDQcZNnM0e6ulMYgcryzdy3hVyXv8YbQ+9mVykU3cJ9DRvMbAd177Y7fwDEr/Q2hJibx5wGm79SUAYcnC+01G+/GwWmeQstuKP2"
+  "signature": "H4qXi/caJoZD39rLC1G7/fiWuL5+CV+Y3hKqvfq6ASmxP1/JICEuV/GaCN7++7mEFchmYe1S8VNbqrfGgcignnbPR4VNBr5I5eDgfEHbndRuCaLDJ5fvHoxTHEhkvRsxMMvbMx0a6rsI+eBYy2SrcPZrLsUXXsg7ePYKn3VA8udSO1Z1K0Tu7vt5JFr1bnLvul5s2PoqEtXq7SuFrFkB/omhhhBmCIBzzO2+ILsN39a90L4dFRiP5e9Sm2SYBX6ol+xMsWdFD/4ApDAuFetoNL7YOZA2Gb3N+jqbYAAdp/s33+wTwqkNmdgpdsr6yZco0fC6qxzDVF/k81U2rtGk7z1IOP9AHE5PIiB3Asbb+3qLqx+Og21Hklo0g1NWSnukChc6XFL4yhoh/CjzXOmj+/OX2mK+XvrOwKfp6wK4EB9MlvDbsdaY/i79qxvoXPY0eemCqRgcKwAJh4ukgIbHdaia0iDG1sYgIha1ZGtBzYTUtNg7qf84uFwtajSxJapC"
 }

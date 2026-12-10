@@ -1,27 +1,21 @@
 {
-  "version": "0.9.0",
-  "version_code": 90000,
+  "version": "0.9.0.1",
+  "version_code": 90001,
   "package": "com.astraforge.idle",
-  "size_bytes": 762759651,
-  "sha256": "f4cbae09ed595c6482c6ea41b834921d4b58ff3709729635cb25e40ebbea0b06",
+  "size_bytes": 762757307,
+  "sha256": "dea0309e51c0b633d9b983e3417b0a22c9e6e14768cd6cc04a8a2cbc8210a582",
   "schema_version": 1,
   "enabled": true,
   "channel": "beta",
   "notes": {
     "pt-BR": [
-      "O Diário de Missões tem seis abas e novas rotações Diárias, Semanais e Mensais.",
-      "O Perfil ganhou 123 séries de Conquistas, títulos, brasões e personalização.",
-      "Chat global em Mundo, Medalhas PvP e novo Resumo da tentativa de Grondar.",
-      "Dungeons Infinitas podem conceder retratos raros. Ascensões, saque e inimigos receberam ajustes."
+      "Corrigidas as bordas do Perfil e as marcas de botões da campanha atrás do topo do painel."
     ],
     "en": [
-      "The Mission Journal has six tabs and new daily, weekly and monthly rotations.",
-      "The Profile gains 123 achievement series, titles, crests and customization.",
-      "Global chat in World, PvP Medals and a new Grondar attempt summary.",
-      "Infinite Dungeons can drop rare portraits. Ascensions, loot and enemies received balance changes."
+      "Fixed the Profile frame edges and removed partially visible campaign buttons behind the panel."
     ]
   },
-  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.9.0/Astraryx-Idle-v0.9.0-universal.apk",
+  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.9.0.1/Astraryx-Idle-v0.9.0.1-universal.apk",
   "signature_key_id": "astraryx_manifest_2026_11",
-  "signature": "V+hY7axEwZ1Ck5vlAA5J5YrrO9rdsNFHK77BdYdBket+V7OHKXDdfQ+2c4ia8ZxuSnn9qwQEzPfZJfhbZ29nBXU88hgmh0Go23fVvqCOj4G6m6ZQ2YqaHfJa+PYyfyOmsvK9nws10xeOwl0MJGw3UDN28TNOLZcL7k94i92Go9yCr6HpNNAjswnsRRJynBlEpu6I935DeRRhEn8RzK/Hho2IbCNrBpcrztmVUbFQwwM3xX6RwpE22exrIJFbSVKyc9+We+CrHhAXpxPmvKJAbAhi80O756nCGpjZyJwCysOb1NNYwCz01EPVCMqBDNOqRNshMj9+qRsja6v0eOp+KApp4T63+zH5S14P/+1yvAxQy3z6aRfZyC/4bMX1gWXPmtAMPTr5S5YmdYbIc1dLji2jvt34aR9T6TlySTRN0L7z+RgROGcaJDqW2ub1gEg1lQZZ0ThiQBH5g8lgp9Hs7CPbNI/mdiz4eLdH+klic1++5sTlAKdxzkMp8BRzW0nO"
+  "signature": "h0z7NmrA7uGd4xA00H1C3vNlIFxKCUenp1fAIOY0VOqRqHgEQs/4ss2n1bJGmxeZvlWldQT7x1WHKME53jG7blNLyPW10joxLD717i9bsRgKGEeHxVL1qHm6eTPPsKutdITaof/RJf2f9CgoKPzOi1rOhDLXFBKGdupSrU6A4wjtZdjjuKiFMs2aPj285XVs8PNwncnSNwaRSGhqIRSz6S7D1qk/nJwEoGZsvUcStYbMPhcnk8VRwr98laZZWy24Y1GKI80y3H8dIvl176VVA7qtSCtCh6/Xif9rRarCSksVpZrQSsyuQhlxYOsjQ9r6TDFvci47qPsXNE4go4bKX92RyfsZ4Phiy9jVSGZApKvFIUHQioZLvhIjLS/Tnd4Oe0zoKNMMozcQrxtQcSvpOryz+twElINJ+QSNwhl/EuG05vw5WweWZWQoWcKSaf+lMqeG04A7oELZWWk3127KkTIzeUBBiZxu6E2u8r1jbXgwe/XyoSRKwMfocU7kMlBn"
 }
