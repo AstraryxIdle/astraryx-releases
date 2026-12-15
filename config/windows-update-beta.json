@@ -3,26 +3,30 @@
   "enabled": true,
   "channel": "beta",
   "package": "astraryx_idle_windows_x64",
-  "version": "0.9.0",
-  "installer_revision": 2,
-  "version_code": 589827,
-  "size_bytes": 1026310144,
-  "sha256": "625a8f8e6831c18b5cef19bd52d5374d3a1d608419b5c1e6702d84c3f345ed58",
-  "msi_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.9.0/Astraryx-Idle-v0.9.0-Setup-x64-r2.msi",
+  "version": "0.9.0.2",
+  "installer_revision": 1,
+  "version_code": 589846,
+  "size_bytes": 1061253120,
+  "sha256": "9354036f26348dd7aac2242b21f025eaa6f6ab05e3a8ed3cc516ff3c0cf9ae47",
+  "msi_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.9.0.2/Astraryx-Idle-v0.9.0.2-Setup-x64-r1.msi",
   "notes": {
     "pt-BR": [
-      "O atualizador do Windows usa o caminho do instalador no formato nativo e abre a nova revisão após instalar.",
-      "O texto do aviso de atualização ganhou nitidez e tamanho nas janelas menores.",
-      "A moldura do Perfil foi recortada e os atalhos da campanha ficam ocultos atrás do painel.",
-      "Se a revisão anterior interromper a instalação, baixe e execute o instalador pelo site oficial."
+      "Entrada renovada com duplas de heróis, música e aviso de privacidade em minuta.",
+      "Loja da Cidadela com fichas de recrutamento, preços e confirmações de compra.",
+      "Novas animações e ajustes em Mira, Dorrik, Vaelor, Fae e Morvann.",
+      "Melhorias na Formação, nos Atributos, nas Habilidades e na leitura da campanha.",
+      "A Loja reaproveita consultas recentes. O resumo do combate abre sob demanda.",
+      "O Códex exibe apenas “Em breve”. O aviso de atualização distingue falhas de conexão."
     ],
     "en": [
-      "The Windows updater uses the native installer path and opens the new revision after installation.",
-      "Update text is sharper and larger in smaller windows.",
-      "The Profile frame has clean edges and hides the campaign shortcuts behind the panel.",
-      "If the previous revision interrupts installation, download and run the installer from the official site."
+      "A new login scene with pairs of heroes, music and a draft privacy notice.",
+      "The Citadel Shop now includes recruitment sheets, prices and purchase confirmations.",
+      "New animations and changes to Mira, Dorrik, Vaelor, Fae and Morvann.",
+      "Improved Formation, Attributes, Skills and campaign readability.",
+      "The Shop reuses recent quotes. Combat reports load on demand.",
+      "The Codex now shows only “Coming soon”. The updater distinguishes connection errors."
     ]
   },
   "signature_key_id": "astraryx_manifest_2026_11",
-  "signature": "H4qXi/caJoZD39rLC1G7/fiWuL5+CV+Y3hKqvfq6ASmxP1/JICEuV/GaCN7++7mEFchmYe1S8VNbqrfGgcignnbPR4VNBr5I5eDgfEHbndRuCaLDJ5fvHoxTHEhkvRsxMMvbMx0a6rsI+eBYy2SrcPZrLsUXXsg7ePYKn3VA8udSO1Z1K0Tu7vt5JFr1bnLvul5s2PoqEtXq7SuFrFkB/omhhhBmCIBzzO2+ILsN39a90L4dFRiP5e9Sm2SYBX6ol+xMsWdFD/4ApDAuFetoNL7YOZA2Gb3N+jqbYAAdp/s33+wTwqkNmdgpdsr6yZco0fC6qxzDVF/k81U2rtGk7z1IOP9AHE5PIiB3Asbb+3qLqx+Og21Hklo0g1NWSnukChc6XFL4yhoh/CjzXOmj+/OX2mK+XvrOwKfp6wK4EB9MlvDbsdaY/i79qxvoXPY0eemCqRgcKwAJh4ukgIbHdaia0iDG1sYgIha1ZGtBzYTUtNg7qf84uFwtajSxJapC"
+  "signature": "iGZjm8Gnui3b4VCzvgGZDXjjVWCtPdiEhKAqx08Q6jiTbqwz2xsAkOxCDEdeu8AFwigtBN4K++qfmYSATZfR/4QI85qmXs20XFSgZjI+RVs3kDtvBAkwjlfUY6GZoqzlLXfgXbF06A3VeXULazCbTKyj7xOcOldgiHazQnLirvFcSLX/KyFfI9nX3Jgp7aywtd07UHjycIUxTPc0UvQcWwfcVVSPFuGcAqOHncRz1LLIRJS5kTKXrnZVJTprzIx7ua4HlXY95c1DSHj6j+pHF9ZWiRCjevTOUF1TrGtYQev0JNf4o/2O1ZOvl6/zBxBwXlkNvgdbj+Viu/p90ntYfaw5+ic59DZ9XvU5gC78LbRNof1xYmo2/fPmH2FeXd4ViI9uWfJRE7OhjUYp7qLdL5/kQ0II0VPMjfqepEOdXWk5AeSZvXa8S8tEzvnbTNPEwL0UxEl81AWrbaJySlf3a9sfahcCuI9Q0NCDjd1WLhODzFuTuc/ooxdq8topHTV7"
 }

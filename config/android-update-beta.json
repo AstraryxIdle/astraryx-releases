@@ -1,21 +1,31 @@
 {
-  "version": "0.9.0.1",
-  "version_code": 90001,
+  "version": "0.9.0.2",
+  "version_code": 90002,
   "package": "com.astraforge.idle",
-  "size_bytes": 762757307,
-  "sha256": "dea0309e51c0b633d9b983e3417b0a22c9e6e14768cd6cc04a8a2cbc8210a582",
+  "size_bytes": 801952052,
+  "sha256": "04439d574a7828dd6fe85a6a40b5ad5277606c466a042c7183516bd22a84ba9c",
   "schema_version": 1,
   "enabled": true,
   "channel": "beta",
   "notes": {
     "pt-BR": [
-      "Corrigidas as bordas do Perfil e as marcas de botões da campanha atrás do topo do painel."
+      "Entrada renovada com duplas de heróis, música e aviso de privacidade em minuta.",
+      "Loja da Cidadela com fichas de recrutamento, preços e confirmações de compra.",
+      "Novas animações e ajustes em Mira, Dorrik, Vaelor, Fae e Morvann.",
+      "Melhorias na Formação, nos Atributos, nas Habilidades e na leitura da campanha.",
+      "A Loja reaproveita consultas recentes. O resumo do combate abre sob demanda.",
+      "O Códex exibe apenas “Em breve”. O aviso de atualização distingue falhas de conexão."
     ],
     "en": [
-      "Fixed the Profile frame edges and removed partially visible campaign buttons behind the panel."
+      "A new login scene with pairs of heroes, music and a draft privacy notice.",
+      "The Citadel Shop now includes recruitment sheets, prices and purchase confirmations.",
+      "New animations and changes to Mira, Dorrik, Vaelor, Fae and Morvann.",
+      "Improved Formation, Attributes, Skills and campaign readability.",
+      "The Shop reuses recent quotes. Combat reports load on demand.",
+      "The Codex now shows only “Coming soon”. The updater distinguishes connection errors."
     ]
   },
-  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.9.0.1/Astraryx-Idle-v0.9.0.1-universal.apk",
+  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.9.0.2/Astraryx-Idle-v0.9.0.2-universal.apk",
   "signature_key_id": "astraryx_manifest_2026_11",
-  "signature": "h0z7NmrA7uGd4xA00H1C3vNlIFxKCUenp1fAIOY0VOqRqHgEQs/4ss2n1bJGmxeZvlWldQT7x1WHKME53jG7blNLyPW10joxLD717i9bsRgKGEeHxVL1qHm6eTPPsKutdITaof/RJf2f9CgoKPzOi1rOhDLXFBKGdupSrU6A4wjtZdjjuKiFMs2aPj285XVs8PNwncnSNwaRSGhqIRSz6S7D1qk/nJwEoGZsvUcStYbMPhcnk8VRwr98laZZWy24Y1GKI80y3H8dIvl176VVA7qtSCtCh6/Xif9rRarCSksVpZrQSsyuQhlxYOsjQ9r6TDFvci47qPsXNE4go4bKX92RyfsZ4Phiy9jVSGZApKvFIUHQioZLvhIjLS/Tnd4Oe0zoKNMMozcQrxtQcSvpOryz+twElINJ+QSNwhl/EuG05vw5WweWZWQoWcKSaf+lMqeG04A7oELZWWk3127KkTIzeUBBiZxu6E2u8r1jbXgwe/XyoSRKwMfocU7kMlBn"
+  "signature": "NmjWr1x3WDo/Q/R80gTTlzHSu4XhbwKWCHGMGu2PDZKqK7m3A6itYN6ZJPeDnk3IaHMDVev6TgwyXPpF1V0FlebihpAu2Rie9Va2vlQCZVbGyldxZAN4sBOYeng/0qFDIyCMxX03meEg0KfEOgNiaFndXNOAsHHpNfmhcUzwqZNcA9oBftATe/Mwpohm/mVfJf8dlVB7gzRDw9AtDft/7XTSXH9QuDbXlyGfAtYJxxM18WtV1xQM/83DYBdfHacTJo/3A01qa7xhBCsS7VqLu/fdipCzRhzReaCqoEgjVyj90qMqYcdn8W/aJBy3SGry3RJaDt3nbNVpPdiGtcRWMqbCmi0KnCSy/NbF/gfCf0fNcJ6NtaC9MVL7EH7Kd4FucYgWosbp09Up8oHsMYixUjeiBNOchjqKtrCrcByesEvOXgZEyiG5KEEtPLhRMe8zFhAxoU08dnhiQ2yXDHLxpFw1YkaWwhE8L9+oEEpHvbGAMMJCse/YgZjjpgLZsw/m"
 }
