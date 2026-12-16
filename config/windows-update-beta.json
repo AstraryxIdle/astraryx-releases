@@ -3,30 +3,24 @@
   "enabled": true,
   "channel": "beta",
   "package": "astraryx_idle_windows_x64",
-  "version": "0.9.0.2",
+  "version": "0.9.0.3",
   "installer_revision": 1,
-  "version_code": 589846,
-  "size_bytes": 1061253120,
-  "sha256": "9354036f26348dd7aac2242b21f025eaa6f6ab05e3a8ed3cc516ff3c0cf9ae47",
-  "msi_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.9.0.2/Astraryx-Idle-v0.9.0.2-Setup-x64-r1.msi",
+  "version_code": 589856,
+  "size_bytes": 1069010944,
+  "sha256": "5382da7c9baab7385e0b9de132f3e6e843af41bea2daeb9182217d3301662ae3",
+  "msi_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.9.0.3/Astraryx-Idle-v0.9.0.3-Setup-x64-r1.msi",
   "notes": {
     "pt-BR": [
-      "Entrada renovada com duplas de heróis, música e aviso de privacidade em minuta.",
-      "Loja da Cidadela com fichas de recrutamento, preços e confirmações de compra.",
-      "Novas animações e ajustes em Mira, Dorrik, Vaelor, Fae e Morvann.",
-      "Melhorias na Formação, nos Atributos, nas Habilidades e na leitura da campanha.",
-      "A Loja reaproveita consultas recentes. O resumo do combate abre sob demanda.",
-      "O Códex exibe apenas “Em breve”. O aviso de atualização distingue falhas de conexão."
+      "Grondar ganhou um novo painel com habilidades e recompensas.",
+      "Novos equipamentos de chefes e escolha de atributos na Oficina.",
+      "Correção no cálculo do poder dos equipamentos."
     ],
     "en": [
-      "A new login scene with pairs of heroes, music and a draft privacy notice.",
-      "The Citadel Shop now includes recruitment sheets, prices and purchase confirmations.",
-      "New animations and changes to Mira, Dorrik, Vaelor, Fae and Morvann.",
-      "Improved Formation, Attributes, Skills and campaign readability.",
-      "The Shop reuses recent quotes. Combat reports load on demand.",
-      "The Codex now shows only “Coming soon”. The updater distinguishes connection errors."
+      "Grondar now has a new panel for skills and rewards.",
+      "New boss equipment and attribute selection in the Workshop.",
+      "Fixed equipment power calculations."
     ]
   },
   "signature_key_id": "astraryx_manifest_2026_11",
-  "signature": "iGZjm8Gnui3b4VCzvgGZDXjjVWCtPdiEhKAqx08Q6jiTbqwz2xsAkOxCDEdeu8AFwigtBN4K++qfmYSATZfR/4QI85qmXs20XFSgZjI+RVs3kDtvBAkwjlfUY6GZoqzlLXfgXbF06A3VeXULazCbTKyj7xOcOldgiHazQnLirvFcSLX/KyFfI9nX3Jgp7aywtd07UHjycIUxTPc0UvQcWwfcVVSPFuGcAqOHncRz1LLIRJS5kTKXrnZVJTprzIx7ua4HlXY95c1DSHj6j+pHF9ZWiRCjevTOUF1TrGtYQev0JNf4o/2O1ZOvl6/zBxBwXlkNvgdbj+Viu/p90ntYfaw5+ic59DZ9XvU5gC78LbRNof1xYmo2/fPmH2FeXd4ViI9uWfJRE7OhjUYp7qLdL5/kQ0II0VPMjfqepEOdXWk5AeSZvXa8S8tEzvnbTNPEwL0UxEl81AWrbaJySlf3a9sfahcCuI9Q0NCDjd1WLhODzFuTuc/ooxdq8topHTV7"
+  "signature": "lae73vENe47gtvmnOKeR1Sow05fQScEWSihzgUI4/UkM+sEr3s6WnHY22+kEX+Qom+gnd9QnLL+P9NRgKHKLGDLSnAcprKtLx7raqpYxjECB955FTZdC4xWd0KoWVjCyCEggk4cK5Adas2abfemMFg0uAyDjTaZI28JQUbXPsHmUxsnSyT6mUeSRfqEE7bT+j5DyHEsY1WtAD+YvLOofsEzbkCXwhgVIGvRdWdFKZlfsqO4++F4hscJMfj+HId6wH0ozLtdYUFPRYirhdSrXX8CTfoANmyk5ko2fzS65CKGFoxNxZ98kL3XJCt+AB9U25shpOUhkGTmMpBoXTXXCHYxUP+/CKR+gVei0XM1ab3bP0twX+BXB6btP8EckW2K0V1EqdAlrha0NpgX1jb9sb5r7QgW1ngvQ4wfHxcGPM5ekSDB3r/SLO2MNKVu71mSNevpuDJaE0WiXb5DjRpiupObzQVYiRrTXCh7hcbMXns9JarZ4bKEKq3zXoOzLmYVo"
 }

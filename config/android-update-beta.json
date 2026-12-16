@@ -1,31 +1,25 @@
 {
-  "version": "0.9.0.2",
-  "version_code": 90002,
+  "version": "0.9.0.3",
+  "version_code": 90003,
   "package": "com.astraforge.idle",
-  "size_bytes": 801952052,
-  "sha256": "04439d574a7828dd6fe85a6a40b5ad5277606c466a042c7183516bd22a84ba9c",
+  "size_bytes": 809778597,
+  "sha256": "1b83fb839e14a6597f873429a667d15f57ece4156a3f1f8974d6f64c7dacf759",
   "schema_version": 1,
   "enabled": true,
   "channel": "beta",
   "notes": {
     "pt-BR": [
-      "Entrada renovada com duplas de heróis, música e aviso de privacidade em minuta.",
-      "Loja da Cidadela com fichas de recrutamento, preços e confirmações de compra.",
-      "Novas animações e ajustes em Mira, Dorrik, Vaelor, Fae e Morvann.",
-      "Melhorias na Formação, nos Atributos, nas Habilidades e na leitura da campanha.",
-      "A Loja reaproveita consultas recentes. O resumo do combate abre sob demanda.",
-      "O Códex exibe apenas “Em breve”. O aviso de atualização distingue falhas de conexão."
+      "Grondar ganhou um novo painel com habilidades e recompensas.",
+      "Novos equipamentos de chefes e escolha de atributos na Oficina.",
+      "Correção no cálculo do poder dos equipamentos."
     ],
     "en": [
-      "A new login scene with pairs of heroes, music and a draft privacy notice.",
-      "The Citadel Shop now includes recruitment sheets, prices and purchase confirmations.",
-      "New animations and changes to Mira, Dorrik, Vaelor, Fae and Morvann.",
-      "Improved Formation, Attributes, Skills and campaign readability.",
-      "The Shop reuses recent quotes. Combat reports load on demand.",
-      "The Codex now shows only “Coming soon”. The updater distinguishes connection errors."
+      "Grondar now has a new panel for skills and rewards.",
+      "New boss equipment and attribute selection in the Workshop.",
+      "Fixed equipment power calculations."
     ]
   },
-  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.9.0.2/Astraryx-Idle-v0.9.0.2-universal.apk",
+  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.9.0.3/Astraryx-Idle-v0.9.0.3-universal.apk",
   "signature_key_id": "astraryx_manifest_2026_11",
-  "signature": "NmjWr1x3WDo/Q/R80gTTlzHSu4XhbwKWCHGMGu2PDZKqK7m3A6itYN6ZJPeDnk3IaHMDVev6TgwyXPpF1V0FlebihpAu2Rie9Va2vlQCZVbGyldxZAN4sBOYeng/0qFDIyCMxX03meEg0KfEOgNiaFndXNOAsHHpNfmhcUzwqZNcA9oBftATe/Mwpohm/mVfJf8dlVB7gzRDw9AtDft/7XTSXH9QuDbXlyGfAtYJxxM18WtV1xQM/83DYBdfHacTJo/3A01qa7xhBCsS7VqLu/fdipCzRhzReaCqoEgjVyj90qMqYcdn8W/aJBy3SGry3RJaDt3nbNVpPdiGtcRWMqbCmi0KnCSy/NbF/gfCf0fNcJ6NtaC9MVL7EH7Kd4FucYgWosbp09Up8oHsMYixUjeiBNOchjqKtrCrcByesEvOXgZEyiG5KEEtPLhRMe8zFhAxoU08dnhiQ2yXDHLxpFw1YkaWwhE8L9+oEEpHvbGAMMJCse/YgZjjpgLZsw/m"
+  "signature": "7QjYsvEg7UQS0mX2lmJWRHUKuqXW7MQbAA2mSE6UpXz8tO+ZdIj0yUcT/zVsVs58S4KVqIDNF93uVUlpD4V3CM3ZbkHY8MOjTuc0cDOoWC67oQ8V1RwKIxbqIAL8h7m2J0MLJ5GDeSSx2lsK/CG7VIUZuKrmADv6OUTeinHKqmsIdD5HJnmiolaUaRegYoM8RpDBKAM1XpbpCLQLVGslmTbI7cSoYhyzUj/fG3DpJlynmbdrMbBVvhvZP7RKM4oRH5V8lS4B7dAGzMElXnL3RyxFBzn2mVBsvHs2xAFt2se+cIdloeOWaevKBjEC04kr9TGGnm1lEIUR6r+sz2gQh9yUyWNqWPG8u7aexxBq+aBjjjCFDIDzNWYTZRE+El32oysNSaGRdrvlbj2jvPuNl/62cCrpWAJEy+BsRmZ66jXX7FGovQTHmVm7pzaplYUiIQujp8RY5u9Pp3e7uO6Lv8lzs/GutzSGxOuDQs7TePaTWxMhkpbEPr/jNExTgcu3"
 }
