@@ -1,25 +1,27 @@
 {
-  "version": "0.9.0.3",
-  "version_code": 90003,
+  "version": "0.9.0.4",
+  "version_code": 90004,
   "package": "com.astraforge.idle",
-  "size_bytes": 809778597,
-  "sha256": "1b83fb839e14a6597f873429a667d15f57ece4156a3f1f8974d6f64c7dacf759",
+  "size_bytes": 806618214,
+  "sha256": "05d040c9808120aeab3a2851b23a7f06b90d46f18feb441a35b64c3712415a1d",
   "schema_version": 1,
   "enabled": true,
   "channel": "beta",
   "notes": {
     "pt-BR": [
-      "Grondar ganhou um novo painel com habilidades e recompensas.",
-      "Novos equipamentos de chefes e escolha de atributos na Oficina.",
-      "Correção no cálculo do poder dos equipamentos."
+      "Prólogo renovado, com cenas contínuas e um despertar próprio para cada um dos 13 heróis.",
+      "Novas formações e ajustes de combate na campanha e na Arena.",
+      "Acompanhe os ganhos do descanso e as recompensas ao voltar ao jogo.",
+      "Ajustes de progressão, chefes e equipamentos até +20."
     ],
     "en": [
-      "Grondar now has a new panel for skills and rewards.",
-      "New boss equipment and attribute selection in the Workshop.",
-      "Fixed equipment power calculations."
+      "The new prologue flows between scenes, with a unique awakening for each of the 13 heroes.",
+      "New formations and combat adjustments in the campaign and Arena.",
+      "See what you earned while resting and when you return to the game.",
+      "Progression, boss and equipment adjustments through +20."
     ]
   },
-  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.9.0.3/Astraryx-Idle-v0.9.0.3-universal.apk",
+  "apk_url": "https://github.com/AstraryxIdle/astraryx-releases/releases/download/v0.9.0.4/Astraryx-Idle-v0.9.0.4-universal.apk",
   "signature_key_id": "astraryx_manifest_2026_11",
-  "signature": "7QjYsvEg7UQS0mX2lmJWRHUKuqXW7MQbAA2mSE6UpXz8tO+ZdIj0yUcT/zVsVs58S4KVqIDNF93uVUlpD4V3CM3ZbkHY8MOjTuc0cDOoWC67oQ8V1RwKIxbqIAL8h7m2J0MLJ5GDeSSx2lsK/CG7VIUZuKrmADv6OUTeinHKqmsIdD5HJnmiolaUaRegYoM8RpDBKAM1XpbpCLQLVGslmTbI7cSoYhyzUj/fG3DpJlynmbdrMbBVvhvZP7RKM4oRH5V8lS4B7dAGzMElXnL3RyxFBzn2mVBsvHs2xAFt2se+cIdloeOWaevKBjEC04kr9TGGnm1lEIUR6r+sz2gQh9yUyWNqWPG8u7aexxBq+aBjjjCFDIDzNWYTZRE+El32oysNSaGRdrvlbj2jvPuNl/62cCrpWAJEy+BsRmZ66jXX7FGovQTHmVm7pzaplYUiIQujp8RY5u9Pp3e7uO6Lv8lzs/GutzSGxOuDQs7TePaTWxMhkpbEPr/jNExTgcu3"
+  "signature": "BMbU12TaciXCUaRpjyOFuvHurAmQMY0xVjGJ14wF3/p5gXSVB8+CbQivncNOaW92UMhcCxao60uwyjsLUBrS5yTOc8nX175mE/nxiYYk6aYMx/3UWXQfidkIkur6vHsuY9ZSi9y79S1JBHrhZ8zv7Y56TwN8JEBZNNxZI6YJxfnX8PM4+3dPVXrKKfAygLgmhZiqj5lpyhkA26yDxdo1ko5r0jgaun5iWTC5hA6XX4as/rMT9WTElhfRk7sIYyPQvmQJLt5WOIyD+jQr/PP+MKOxiump1m4dAncCMySZ9qcAxQeGMjzJzYDrky7R6b56tW91AIPi99wKu+utquVLO6Hnw685y/1yAcNw8HWN08qxZJITFxlBlUtSvKD1olBIVVfWN1cLFhBx/Lgx/5D5EksBWcbIlyjwk9zMenaZALug4CeXG3qUlmJmxiwz17+nVL5Sb778JRR7nZ6btbVGnA1noqSGVz96yd1sUrWkXxBVy1n2XAVsripQnas6GRB+"
 }
